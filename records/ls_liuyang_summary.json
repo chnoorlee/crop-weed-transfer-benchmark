@@ -1,0 +1,659 @@
+{
+  "arm_percent": {
+    "student_supervised": {
+      "liuyang": {
+        "mIoU_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            71.67283410658588,
+            70.79538077969737,
+            70.54829116692879
+          ],
+          "mean": 71.00550201773734,
+          "sd": 0.5909842694943263,
+          "ci95_low": 69.53741570678005,
+          "ci95_high": 72.47358832869463
+        },
+        "weed_miss_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            47.04727625170353,
+            49.06343718184455,
+            51.851355201526054
+          ],
+          "mean": 49.32068954502471,
+          "sd": 2.4123490051821497,
+          "ci95_low": 43.32808240712298,
+          "ci95_high": 55.31329668292645
+        },
+        "crop_to_weed_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            0.14549181834988825,
+            0.07921738970624607,
+            0.062324078356936645
+          ],
+          "mean": 0.09567776213769033,
+          "sd": 0.04395936918701391,
+          "ci95_low": -0.013523364648633185,
+          "ci95_high": 0.20487888892401385
+        }
+      }
+    },
+    "student_kd_uniform": {
+      "liuyang": {
+        "mIoU_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            76.14274492757761,
+            73.69720237959044,
+            75.60246491995896
+          ],
+          "mean": 75.14747074237567,
+          "sd": 1.2846923229824025,
+          "ci95_low": 71.95611809473894,
+          "ci95_high": 78.33882339001241
+        },
+        "weed_miss_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            41.48539644379787,
+            50.562268910211266,
+            40.7039600324402
+          ],
+          "mean": 44.25054179548311,
+          "sd": 5.480062508251602,
+          "ci95_low": 30.637311855474238,
+          "ci95_high": 57.86377173549198
+        },
+        "crop_to_weed_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            0.04500826035284313,
+            0.05344274505390324,
+            0.08525767003019635
+          ],
+          "mean": 0.061236225145647576,
+          "sd": 0.021226339623193757,
+          "ci95_low": 0.008507074403268651,
+          "ci95_high": 0.1139653758880265
+        }
+      }
+    },
+    "student_kd_cwd": {
+      "liuyang": {
+        "mIoU_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            77.49644200957493,
+            71.71786824000186,
+            76.84507082666698
+          ],
+          "mean": 75.3531270254146,
+          "sd": 3.16502779326992,
+          "ci95_low": 67.49076212511918,
+          "ci95_high": 83.21549192571001
+        },
+        "weed_miss_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            40.730988171933056,
+            56.33894283797716,
+            37.31204911564442
+          ],
+          "mean": 44.793993375184876,
+          "sd": 10.143307135322027,
+          "ci95_low": 19.596621597517604,
+          "ci95_high": 69.99136515285215
+        },
+        "crop_to_weed_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            0.07936518009989484,
+            0.01672639514001201,
+            0.08867249747873936
+          ],
+          "mean": 0.06158802423954873,
+          "sd": 0.03912902839703454,
+          "ci95_low": -0.035613870829329874,
+          "ci95_high": 0.15878991930842734
+        }
+      }
+    },
+    "student_label_smoothing_010": {
+      "liuyang": {
+        "mIoU_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            73.97328708258705,
+            66.77257544989718,
+            71.39087996855096
+          ],
+          "mean": 70.71224750034506,
+          "sd": 3.6480088438031837,
+          "ci95_low": 61.65009115831404,
+          "ci95_high": 79.77440384237607
+        },
+        "weed_miss_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            43.69864894675472,
+            60.467157514401606,
+            36.470510868817215
+          ],
+          "mean": 46.878772443324515,
+          "sd": 12.31034734068603,
+          "ci95_low": 16.298174368430892,
+          "ci95_high": 77.45937051821814
+        },
+        "crop_to_weed_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            0.13113006950825631,
+            0.051366724700766614,
+            0.10243091377218166
+          ],
+          "mean": 0.09497590266040153,
+          "sd": 0.04040087482626085,
+          "ci95_low": -0.0053854340869919776,
+          "ci95_high": 0.19533723940779502
+        }
+      }
+    }
+  },
+  "paired_pp": {
+    "student_label_smoothing_010_minus_student_supervised": {
+      "liuyang": {
+        "mIoU_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            2.300452976001168,
+            -4.0228053298001925,
+            0.8425888016221705
+          ],
+          "mean": -0.2932545173922847,
+          "sd": 3.311118230218275,
+          "ci95_low": -8.518528181450847,
+          "ci95_high": 7.932019146666278
+        },
+        "weed_miss_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            -3.3486273049488062,
+            11.403720332557057,
+            -15.38084433270884
+          ],
+          "mean": -2.4419171017001964,
+          "sd": 13.41528302427716,
+          "ci95_low": -35.767327577364405,
+          "ci95_high": 30.88349337396401
+        },
+        "crop_to_weed_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            -0.014361748841631938,
+            -0.02785066500547946,
+            0.04010683541524502
+          ],
+          "mean": -0.0007018594772887932,
+          "sd": 0.03597915923062632,
+          "ci95_low": -0.09007904576251889,
+          "ci95_high": 0.08867532680794131
+        }
+      }
+    },
+    "student_kd_uniform_minus_student_label_smoothing_010": {
+      "liuyang": {
+        "mIoU_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            2.1694578449905606,
+            6.924626929693261,
+            4.211584951408
+          ],
+          "mean": 4.435223242030607,
+          "sd": 2.3854598759573657,
+          "ci95_low": -1.4905875959252057,
+          "ci95_high": 10.36103407998642
+        },
+        "weed_miss_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            -2.2132525029568555,
+            -9.90488860419034,
+            4.233449163622986
+          ],
+          "mean": -2.6282306478414035,
+          "sd": 7.078298090271632,
+          "ci95_low": -20.21169786955678,
+          "ci95_high": 14.955236573873973
+        },
+        "crop_to_weed_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            -0.08612180915541318,
+            0.002076020353136629,
+            -0.01717324374198531
+          ],
+          "mean": -0.03373967751475395,
+          "sd": 0.04637401566033992,
+          "ci95_low": -0.14893911866623713,
+          "ci95_high": 0.08145976363672922
+        }
+      }
+    },
+    "student_kd_cwd_minus_student_label_smoothing_010": {
+      "liuyang": {
+        "mIoU_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            3.5231549269878855,
+            4.945292790104688,
+            5.4541908581160214
+          ],
+          "mean": 4.640879525069532,
+          "sd": 1.0008623875308733,
+          "ci95_low": 2.1545995238381126,
+          "ci95_high": 7.127159526300951
+        },
+        "weed_miss_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            -2.967660774821667,
+            -4.128214676424449,
+            0.8415382468272057
+          ],
+          "mean": -2.0847790681396368,
+          "sd": 2.5998502092500293,
+          "ci95_low": -8.543165018082506,
+          "ci95_high": 4.373606881803234
+        },
+        "crop_to_weed_percent": {
+          "seeds": [
+            3100,
+            3101,
+            3102
+          ],
+          "values": [
+            -0.05176488940836148,
+            -0.03464032956075461,
+            -0.013758416293442308
+          ],
+          "mean": -0.0333878784208528,
+          "sd": 0.01903416599308069,
+          "ci95_low": -0.08067136797775844,
+          "ci95_high": 0.013895611136052838
+        }
+      }
+    }
+  },
+  "interval_scope": "unadjusted 95% Student t, df=2, seeds conditional on fixed cohorts",
+  "status": "complete",
+  "historical_summary_sha256": "c3d2144d89f147acd079e11b4f2efdb1801481fd4e0ea799f8a771b3273155f0",
+  "checkpoint_manifest_sha256": "688fd4cc7a4c3850bb9c58eceaee12bae208ab8d9c19453c059f172aab12d913",
+  "archive_sha256": "f7d10e8595951226f082aa585eb4783cc60f24c730f8321897d29bd9ea3a71de",
+  "test_file_sha256": {
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r01c04.jpg": "289ff08454eec13f1d1a9ea206eb4dfae52311fa60dfb42579f7b5969c803597",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r01c04.png": "7a70f7c8fb873df7eb3e2f124aec83c55505d2b33a1f0e54f4bffd0c85a9065b",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r02c02.jpg": "63b9589feb95332303529179941121f18513b4880e3b5d7e6261c1f59181a37a",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r02c02.png": "78b8b9a89854b8c8c3692f0482ba2e38abb5fdf5bac6de2f0eacebffabf7c4bd",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r02c06.jpg": "b8c38bfe5f5f0c647efcbf3b768109ec230562a941a281434196a084ec914cf5",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r02c06.png": "0cb8dc4aa18ac8029d37eac69ba4a4c0854be9017ee78f2e18a34da1a0f8b57d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r03c01.jpg": "11a1fa6905eb09a41cc4e54e2825e85b0d2fcbfe64af132ff2f8818b87c6d4fe",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r03c01.png": "226342583a2cab6708866ecfa3b0535ed7c03532e56f2cba02a9f984dff1a2fa",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r03c02.jpg": "559abc8fcfc0e4712a85eafb58009256215534844da3e05590cf668153290246",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r03c02.png": "b752d32d97c74f087574505a8a80800ebc581a66e146d44b85625004aa275865",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r03c03.jpg": "3ad17bf0a82908c0713c20ab1e4b85d81c692c9ff0bb02cc8f6c77d45989232c",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r03c03.png": "158e4294f82966ff51e88fc4629851b7873f6f14b3fdefcfb85ff7272760160f",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r05c03.jpg": "9ce0c4773fdfc72ec2690632738a0cb49a9cf29fa60eaf603d6d2ca37de79edd",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r05c03.png": "96594b6cf11a71c4e7fb35fbbc609dac3afccd87f0c3f232d30daf5df607aec6",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r05c05.jpg": "39013c8bb6fb44743b69a6dc848df7f9f4b302e8f6f98d081ce402933c69780f",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r05c05.png": "dd60a22cb25e2e77697f89d1265aaf0644b1323188da80d6fa43d89b1f574d53",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-1__r05c06.jpg": "9bdee53c0f369ae83ac993e9ee8448419a917f3b0b1fe838db3a68ccddd91a2b",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-1__r05c06.png": "4dfaaacfa84d1d04a23eb5b012f65c707fdb1bd2ceba21cd7025af9624741aa3",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r01c02.jpg": "b3ec96a8837ae1a99715100897907d80bb6cae5ad61a7bcd63f36adeb9a03454",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r01c02.png": "ac0aea7b249772dcee562619a59195902682ad3ec97a7bbbb9cf03d109574528",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r01c03.jpg": "a0f2b9763860875deab67583a6b075d8bd02c99a694a73c550e1a6c99882a3fe",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r01c03.png": "e1f17639f0c3871c47a54cdb90a7b9c5d0a68cf59645c082e11dff2acd482f13",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r01c04.jpg": "2dcf3cb1d2354b33daaf60cd835710e45d6f2d244b7accd6c3579ccbeb079e06",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r01c04.png": "d2a18b1276a398dfdb2168ebb0a0d61342a52d3de8dc69bb4e52bc7a745eff0f",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r02c03.jpg": "9ffc9fbcc2a020974c8914883d80c881799a7cf9a8b0dd85d50aad047506b49d",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r02c03.png": "1257b0d9af898abc41d4aa3c922b708d5e14aae7a57fa0bdcecb67d210580e0d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r03c03.jpg": "8dace373a073c08f74262bfb3271b451f546a7d4e513e3b5c6e7b3c5fe05cf96",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r03c03.png": "204e6cbe17b427a8cb979477def1edf9b723cd4ebffdc2e0e7839656cb88f9f2",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r05c03.jpg": "6ab42713d1ef974a6d12d0639b26e7113f8ec58c104803dab48308be0c2d84a7",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r05c03.png": "35ddc526fdf9a0b9a245a611553bda817422ff8cc872298f1ccaf998e72408cc",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r05c04.jpg": "e69edea33dd73f7c5350e5e439e34aa555350759234196e99c2dd9083936b85b",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r05c04.png": "191341efb49af2806d58d8b3b21188db8871c18f7cd7afddcdb982266e055615",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r05c05.jpg": "65d62900cdaf6f6191ccd3c2273fcfed33112c66225949e858ff403912e370f8",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r05c05.png": "221e8dd650d9d8bc4d1b9cfa92224b98b4fa3f3265ee1311dfeb8c5b528b8937",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-2__r05c06.jpg": "8e6044a639b22af053194da7c58881c1097df38e6f308334e73ffa9a3760840b",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-2__r05c06.png": "eb2da7776f7950e9c2db23541401184e33f913666e6f802b2d7ee22be2ef1bae",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r01c02.jpg": "de249cddd01b6a38d93d1db51442dd0b06a0e335b6452ce890e6e677981f44ca",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r01c02.png": "564c27a068ffadf032c5b042703415efdbd821c4cba5759e2b33940cc634cfff",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r01c04.jpg": "1bf9906122144811b783f63a8f7e5c52afb14987317fec7ed0221f9e8bbb9a77",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r01c04.png": "42ac6823821f0cd8ae181305abb721c8776c1ed8265c83429457b311ece582be",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r02c06.jpg": "25b756d17c2a96c3e994eb96617310fcad800edf6e8192dbfd219b0c3e16b0f4",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r02c06.png": "37c9409eb5bff48de28d9682f00c476f84b67450da31fc5e7787bcd5b2f199e8",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r03c01.jpg": "9d56a802dfcd0a22f7d430ea95ce7b7fbb49a50b8893d135c0f48497a3faceb5",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r03c01.png": "784d6bba10653b130ebc9ac3be0adb59b65e7607c5ac4f170a9c6e514818d6d8",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r03c05.jpg": "b55a9df498a1e46201e8350a420b59a5400ba76a759e282acd4d34e8464401cf",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r03c05.png": "adbb20ca9d0dbc65aa6cf1663aed87df0ecfef5ef7903a8414777822ea888a56",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r03c06.jpg": "67ace690ab6a04dded802be61109965fd063977cd3d2694740a8068334805b3a",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r03c06.png": "e49ce7a5ae5ae312a4092ddd919128bf1e7e8f2401eb6d9202aa7aa9622bceef",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r05c03.jpg": "91a952a7c903782a6aff00f118bef5e9af90decc2de8d4163b7bddaf06663fd1",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r05c03.png": "a4d5f66938868cdcc0e7983b4f2a9a6114c238e0d90a6841519499a6e88ad703",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r06c01.jpg": "85fb57ad9c947de525b97cd473c03886264ce0a88d440a897dc95cb4abd2f0ff",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r06c01.png": "085565d6fc3707dd2d4002b7e9d68feedc5a2b00b036787610d02308eb19a7f6",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-3__r06c03.jpg": "03218623717d10b6722d877024bd23e223e0e86132cb412992c6042966d9d0e8",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-3__r06c03.png": "d7df4433fa0382a45232640e2132f4b42ed77d8728f751e23d41eb5b65ba7793",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r01c04.jpg": "6d1812c676522f7aaacd34dffee003feb71530af637b8d0209a6a70afbea5a7d",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r01c04.png": "78f8eaf3a93a1c9bb34c11cceab08be57890e6600bb6de9de1af764f86093d19",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r01c06.jpg": "b7afdab04bb1ddab63b2041583d090198957af73a654b2cf3200f85865c83b58",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r01c06.png": "c6ba9f16e11e54cb1dee11891c2a17afb4e19f56f2cf77946ce15d2bb2015d22",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r02c05.jpg": "149b8c31659c0dc45ba4f6d5dc683b50c9e52698b3668c6316593c9b78048d26",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r02c05.png": "5bbf1d34648dc0003ba48d63c20168c54550c69c0b1e21ef3f964c5df4956511",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r03c03.jpg": "45851c2832e6eaba68b251752d2d2e7d1a44924d59659a2590fee3549dec7d6f",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r03c03.png": "55984c2b4fd8a65ec8581e7a3860bc11e276b7a0039c88a9d4cad562f4de60c0",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r03c04.jpg": "c382d9ef898f3feb039958aee79f5c3e864d16fd129d9774616101347327280f",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r03c04.png": "eb66eb2d115959faed71a8eb0c32018781f5cc58e39a613790a7205897f6b4e8",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r03c05.jpg": "f6a73483113ee97e1dd102056fe77d20b947cf66c04015180da5124074db842b",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r03c05.png": "9a6a64d877a83a4d2cec5bb95379d5071ca5d96a7b1f316b3becca50cc3f9a85",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r04c03.jpg": "1d7dadd18e6eb8592889f01296178e57f19c6f4b1fe22341bcfb3466b4b81681",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r04c03.png": "83c747b70df044d42fb7908722845967e54504b0f51b036bec32fb18c60a9041",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r04c06.jpg": "3ea76fbf9a06640076ae1030e2288899608ad6be1a0fcf5b947ff6d8a2c627ec",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r04c06.png": "a41582aafdfac99ea622b9cd0018bb3c1356c605c35ef98a362b7bba6cf7967f",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.13__5-4__r05c01.jpg": "a3ccfecf0b9d5cced6fdf88697a335c18589face857034c60c5ab9bdccc54259",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.13__5-4__r05c01.png": "189a6ac84de5acf6549666cb60c31961d7613697a459a31979e849882c4c66ce",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r01c03.jpg": "d97a75f3961a76497b56f5f5894ed15ae53d9df56a63140ef174c3065fda39e4",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r01c03.png": "212ce7665c8cabe89fed228b2cce98911b4a15636c2e725ad74cd45c17f09351",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r02c03.jpg": "64c9b904e3c9ed380346234f0d5a12b5bf9c46b25e4af7c87435b07cbdd54cf3",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r02c03.png": "793ee25e942a0d3df1a8bb194b41f00153d6c1ca7d106040acae5ed6ef9dd1cc",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r02c04.jpg": "713c85cf2a607627a4566acf66927a090c2842960fe5c21e1d7ab6747f58050d",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r02c04.png": "f532ba2b82e829748dec711145a40bbaebb445e46fa5fcf3113312fe3f1f4857",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r03c02.jpg": "943b2fe85538db1c88d375351214fae7c6d569b77229efe3a657769d18cb0bb6",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r03c02.png": "eba9bc798758469031194e8c0cff1d3a8fe85f67c7e260f2a56d75c4dafdd5ab",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r03c03.jpg": "c0af69a3cc700d427a6ba96284f2fbd90bf3ce543b2b723e2b6b4634ad3c1212",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r03c03.png": "7d627214974692b5e95a07d387c027ab113adb460660b1a34feec42f213b792d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r03c06.jpg": "f08a95bf1811930a67eb506f152fa8b7639f6ce0b51d8fa50d6d83dcd0f54f8d",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r03c06.png": "bd794896ea1bfa455e92ffc6d64ead4eb5080d87314e43bfb80de669c5b392d6",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r04c02.jpg": "f82953ba5d21e9e8334bad9ceb8e64baa3bf51fa43e1897a2bac4e5e5eb0d67b",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r04c02.png": "b83ffa64a3183375b031e982526f93d491517a167c56700aca2e7112fd23c519",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r04c03.jpg": "62e452b244cd986725726b7dcfea1286071e8d075a59e6525e5984e59d963d6c",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r04c03.png": "b82a812225090c6e8e732cb775aea5ef226e1a0fc79751dfb215048958ca2105",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-1__r05c06.jpg": "6226e97930e660bb4e70a37376476eb346c41d4a00bc678cb117068d42c2302a",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-1__r05c06.png": "5a5e61908f4adad9c1b4bf238c432409c8b7859d93d8f76a52bb408f8b985ebe",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r01c04.jpg": "7f8a26488b76c3a5411609a2a137e7dbd5824bbc60ac5ef7e836f672a5734dfa",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r01c04.png": "2566713ce006b2fb50ed92e99f7cf708ee54d05f857d68ef3e1cce92aec84094",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r02c05.jpg": "81ba8491b9643ae04fcb17a18f5a5b2b43fdf8d8eb5dc8287b126bfdada48a4a",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r02c05.png": "53133aecea44d673cc72ad3b661eaa11f251be958d76528c64cd097af889a8f5",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r02c06.jpg": "bc683dd13e14b5173a4385c3d5be87412fb8e8714ed034e2e7ba62b19dcd01aa",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r02c06.png": "a16feb86b9230dad6c1a50e1ebf1cb4771c280fdfc64e33b2e1c0ab99bb83521",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r03c03.jpg": "8c96342deea54f886c2da1824f184d981dd958dd30141575ea927fea17d06819",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r03c03.png": "6178e508a38543693d5805ab52154a598d92efacc6bddb0baeed272c8cd403b1",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r03c04.jpg": "6635c95d83c05d87199ff1bbe7b073978510fde1bab935515690d8ad45fd4d6a",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r03c04.png": "63197aaf1dbf391b8c01be853bb80470ecd45bd57acde45c3c345d435d12d074",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r04c04.jpg": "5ddb53980fba38bdbfe6e93820382fdf68cb61b3eebc0094903841ae663765d2",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r04c04.png": "2fd424962b6fd7468b0131d9754e3609f16051d911721b4b7e154355534b76ae",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r05c01.jpg": "85a0d0b0fc44fdf6d778deb9a94dfa96b14d698409cdc9342a1db61398b2fec8",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r05c01.png": "0b409e05c8e0058da3cc0edbd1ff79cfea5b5850f9513cfe32952047e07881d3",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r05c02.jpg": "c848744617eaff0d35069d03d39157664c8897e997b92db6d7ea345a94e17cd2",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r05c02.png": "19ff02a53436472bc86daa0b594a198eb8b21a0a6c8e3c15b321348062a2247a",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-2__r05c04.jpg": "7bf48f961e0b14a1d52b3a1c8b74212b06606d973cea7d42cf815d670b843f90",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-2__r05c04.png": "271c6fc3f9b050ee28d09bcfe2941eb6d80a9ecbf28491036fd56e24b2661d6d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r01c04.jpg": "c45bd0bf73bb2e32ad5ca2fe8eefbb92cbe6c182a2fe6e10b47c5cd6b0d581e5",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r01c04.png": "913644b3e9b4fec8f3980ac486154620e58174b9f5ec9ea884ca49a42827b099",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r03c02.jpg": "f94efeb58cef43df56d43ca8dda8298336443350f9a717d5ad64a94717b72925",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r03c02.png": "7260f46a4ae75a2d7d568b680c7b963b25660497114566444d4d19b12e845c8a",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r03c03.jpg": "e48ac4d9f2e50de9ada437f62e2fe290757ea02d416c0e9ab5f8c583928f51c7",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r03c03.png": "a5ef313958feedb3685845da68fb30e9f7e0363f94db6cd0ff2a968878fccbfb",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r03c04.jpg": "0b34cdabafeba4727aee3aebba6b92e9c72dd4875ed4c4fe285d97680f4dab3d",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r03c04.png": "35b875b7ae79d9dc275cc50839aab95363d031c8f5556a6d06268fd2517165ad",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r04c03.jpg": "4efa1dc7806a86e2b3b4d971d041ee5c8f1df6233fa97bde94987d066df44b2c",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r04c03.png": "ef3a781956e99aaf9df1f375ba677ddc1343700f0bc4802243985275c07d6efe",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r04c04.jpg": "11b90bff854305a99cbb42932c0378f703d6d1c584ce2ae67b668e74411c306a",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r04c04.png": "99aa4fd4dcd8fda13483bfd51f4d6d1aa792395430dab097d1a940631e574796",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r05c01.jpg": "f77b5db184bd4325504c20b45c059c7c0bb519464d4a96f16b629a520bc526c8",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r05c01.png": "afe0a7023b36242cb41ea48dcb23ef7894bcfb1ee9f6f766e49b5c4123d97511",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r05c02.jpg": "956b71d7901bf32504292efd1211caf01406168513ec1c226f32d629c6038f52",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r05c02.png": "8356fcd924e5de61a295ad8aac8b785626d18cfb2cdf95a96bb7794f9c90b620",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r06c03.jpg": "dc918b87232f5681b1d03ebc1c27dfcc96d45e01f8219107a6eb326eefd3ec3d",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r06c03.png": "e8a0b8bba304857ff49c340cf66793235923dc3a070e798254583053f3af7468",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-3__r06c04.jpg": "aaf080d482e39539c0041e56171d1f8e1636c84eeaad3bf75b726bd17e0e20aa",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-3__r06c04.png": "b28ee0a686264aec942a78c1b68f97b597599c6cd6e798470589c347aba97450",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r01c02.jpg": "4906dcd720a69f5a7ab959ccc4c7bae81fb028d7a467e947bc068e364ca5f833",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r01c02.png": "1b48ea46cde21dd4831f7d745ec551b1ee9f993b0765f9616f6b6bcbdbe4649c",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r02c03.jpg": "fb610b5bb21540f9095ac078dd5f994a90f7d067802d4aa59b437bda61635c19",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r02c03.png": "ba4fdb6ad95a60e66b9cc5ae77068756a87a60a0467a3631c7f76e8bd5c3d62b",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r03c01.jpg": "cc3d4390472a6ede7c19405ab5d8909afcc44a97e28b57c0a76b67cb59b81e87",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r03c01.png": "83cf7afce66c18533b4eeebd1fbb228642be1bbeeca3adfbd4a5c19bb2299c1c",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r03c02.jpg": "4f33e2e9b3e290ffd605cffe895fa47c9c5c9ce2f3ef0e76292474542e945de2",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r03c02.png": "f353a8baea7a12969b65b8dc6c20d87cbf389c5f0e8377210b62bec07673999d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r03c04.jpg": "d6bb6f508c59b64c6aa7423e4b15a20728e49e09e7fb9fc809b4466864ac1b5b",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r03c04.png": "bb6da685e394b03c4a0ed11ca2852c280cbe0baeba614e2b97ad1812bc7705a1",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r03c06.jpg": "ae20f402b8975fda5de2362de8c077fff76a0d18bdc8de03fb2b319317d812cb",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r03c06.png": "da82543095b0ddc8bb953c00acf17d1f3bbde5bcd3daf89768302793c908b67c",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r04c04.jpg": "8a7a05dbaa127bd0e1a870e7f5e9de5dc8a5ed981c1c13206510972a83bce53c",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r04c04.png": "5c62d8533b4c33c23e267d4f5290b150c4d6de1e7ab9fefb9713d304edc77842",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r04c06.jpg": "37078d154dccff5c5bd87c415518a8c4690571f3ca8ebcf00b0d76d50c25c189",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r04c06.png": "0b16852592b42ab2dfff55838a1b58bb42caa43f0521ac95aef504a1ac937ee4",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r05c04.jpg": "4223f7619eaa030551afadfc71c28a32715f684f60b5423ddd4b51fe6bbfa82c",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r05c04.png": "271bbcf5a6a11f8f104698a24ae682ba8f0e882085368b228a4bbec5d16ceaa5",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-4__r06c06.jpg": "e337cb8a420b8e555005f5237c6feb6d704cc664eb76b96e4f52dc41e9780eee",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-4__r06c06.png": "a7aadd1288e101db28079fd2ac8d47b14e2d9a555b548bc3f1dd535ea167caed",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r02c03.jpg": "8254d846565d5cee45da3f011c8647229a743e71ffed1f4a04ace9d1c5c97b7f",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r02c03.png": "b39e9466102487b825764d5c3a73a4351966c3da5884ed3293aa9af80f1f1713",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r03c01.jpg": "3c19b24407b5f0e7378eafc40c95fea67d4d805fb3b0f0236e130428dd4a3028",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r03c01.png": "31eb7d2bf378d9b9dc641d7a30bf1f859fbf99412a45c9e81d4445954d774be3",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r04c03.jpg": "5dd72d57fe28dffc938fe01f358ea2c523d3ccd06783057c6cbe7b90a48c4884",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r04c03.png": "bba1d0c2c26ef5866695e312f831207a466065806c8da22ecce2c04e810b65cf",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r04c05.jpg": "2e5ccb0b9032851e1721491bd8d27ba0f92d661d6c7201041d1285b09d9be03a",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r04c05.png": "9c17c342f47fa5854c5b1c9b927f04b1078678a1870591460ad538da2c27ffa4",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r05c03.jpg": "4c6f38af2976b63b695da0639a6496c61aea7ee7d90ae4183ae0f4dc22bd0be9",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r05c03.png": "a8912105738912a30ad665a25d914102dcab720e49d6c9f42931316dc4f88ba9",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r05c05.jpg": "c82c73c2b73aeba76efe3ca85a6d9f5a9cd65b6eaa0b58bd5d2cf10c51d4debb",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r05c05.png": "cb1bd9e62d1d9e5eacfa68401ba2cea8ca3c46525d3e9de35560784267175bb4",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r06c03.jpg": "3f8581ca04dd8c231db5ffcec8c6190f8c47a890c6654bba4e212adfcf43e5c8",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r06c03.png": "10e50f3dc8c95322ba6919a72e5388ea9d19b95e38b2b4ed6bd8e7134766c950",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r06c04.jpg": "24904f09ee6c64fc5ae4ca773c69460bd056fc5f8bead88dab099630809b68fd",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r06c04.png": "452d1b82e4ee0906637aca2cedd12370916cfe8aae0e8a2fbb40ac876de54cb0",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.4.23__4-5__r06c05.jpg": "d6b571c668cd92f8de069643650144420aff2e469fb205bef99b003ddddc083b",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.4.23__4-5__r06c05.png": "917be0f938643deb2f40d27935daa3d2691697b0ebe7ef899da278b496c9f922",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-1__r01c01.jpg": "45560d1ae462b20ce3f786280f959bf21ceec80492b00e688df12a9d08f8b95e",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-1__r01c01.png": "53ccd75326b661452477ca94a7d79d2fbac4c534affd9d809ba9907cfd7e3a8a",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-1__r01c02.jpg": "4f01750bedd4b3a8d3553fa2198800b3dfb3d1037cdf5aa369e1af425bde4a35",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-1__r01c02.png": "6c9b51f3a8186580c171e6feeb556f16778082112d39a52a0f0236431fcc8c1f",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-1__r02c04.jpg": "3bf36253b6e914cb7fdb741ee0c3a8a6d21c92db50bee94711cc5f787396e467",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-1__r02c04.png": "1f0809a9d80bff905c375ec6b30a28fdd15924c10b4688fcf2d622b93673b6e6",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-1__r04c04.jpg": "a98115c3f8e32d92b9cac9cf798f3b727b0a1fd3b6771b2bf54b90cbb68df31c",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-1__r04c04.png": "4d54b896103a2eaff6751fa82844ed1bb89ad816f6c18ef379dd85032001ca7f",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-1__r05c02.jpg": "d83937f911e677451352cd5c8fc678d6febb6a78617e67ca5c90fcc9323828ea",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-1__r05c02.png": "089f9617a2449516919a1405bf6ac35fc43c985550b9480ec1c2032eee6bddef",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-1__r05c04.jpg": "a3abe7d8f4a2c5d85417a0ecbc939342e139c7e790f07d1b744b353310310a94",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-1__r05c04.png": "d84e14b66316e50666099ba58cd2a137e2c437b7cdb33172798258cc606a40b9",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-1__r05c05.jpg": "070ae9e0d564bf57c6ab73da6e7552341726ff26a3c32ec121a01e9d3c6d18fd",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-1__r05c05.png": "3686c4eff145337c644ddca8219cd63094be653286520b58cfb9ae22a6da7ef6",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-1__r06c01.jpg": "7681133d72d37d121460cf68197929515424fc7c14ff013803da87e1aea41754",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-1__r06c01.png": "df9423231fae180e78037f5272bc2fec78ec9c862ae5c3417e55903d3d3c578d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-2__r02c02.jpg": "261a83d37ea8ec3d0b95d633ba2a5c06a4809de53b1598ec1975b32118472d98",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-2__r02c02.png": "df46e486635b675a4dbbf1cee5a8fbe5622407ccd2dbe97fedf92f7280699099",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-2__r02c03.jpg": "1a691c6d431d8b7aa3b6c82f23454ce6efc72104c756843e3c8abd98588ed956",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-2__r02c03.png": "0e576d51c5042db7dc917f5e5ffc01d7c6509a35ec724be15b2b7592fbceac07",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-2__r03c03.jpg": "6bfb2c95365f6f2cf7827b06ee1b777926ac3fe3c0acf73c3febaf6b6e228159",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-2__r03c03.png": "382eb9293f22bd22e929424815b021168cd6126dbd9de333b1136352478e88f8",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-2__r04c03.jpg": "4d3b1b5978dbfa29c51451eca12033a3ee31cc10caafe8c2212dc46dc2965047",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-2__r04c03.png": "62731b95ec591ad543e62b6dd20a3ecef86dc2d35f89ebe483d41c316ab19336",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-2__r05c02.jpg": "57376308a311e59da67519eb4a3d06366c82f98b29df8c34edf64254f40feb23",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-2__r05c02.png": "34fda16112c9b8bd2242e6d3416b223b9b96f6287bc5ca101dac4b740b7431b2",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-2__r05c03.jpg": "97f781f9113b5266b6dc180555a63f9add6b1f83b7dfaec06979174fc426e14d",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-2__r05c03.png": "eff634b98ebefa3be3c10b9a5c38af30028f11fdb83eb299fdab774f8c8eaed8",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-2__r06c02.jpg": "e6fea7a57e423d6a61e9d2c95f8de52a209581f69b67d0f3b48bc2fafc920dd3",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-2__r06c02.png": "1bbb6294b3e38462d43a0fcac5546bfe074cb4d829fcdba1a2763fbe6df26f6a",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-2__r06c03.jpg": "2f702b5ca0ffd64a17d78c4c749a9bdb123b781e203ddfdf7cbd0e2274e7af15",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-2__r06c03.png": "217d6d69158967aab5d0904c5c084f7ca9cc53f6fbb919591411aec3db767146",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-3__r01c02.jpg": "962d77ea1dc53616f02a325c74c262281c2dfde15cd8a206c61034dd2f3963d4",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-3__r01c02.png": "07968e5fe620ddba24b7db6df01ac1f2edac60dda4df4984b05224866dd9d3f4",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-3__r01c03.jpg": "d3f0615d276c16161f0151eb6898d793a07f010d0a4f399da0b426c0bc52fb22",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-3__r01c03.png": "356dd57e9de11b6fa2779c47e010902c62a94e928efbdf7894400790ad4d0d4d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-3__r02c02.jpg": "db3d1bc0421f9307059955bcb0fd2f86336632ac9cb54e37780a546e317588d7",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-3__r02c02.png": "9493932654ebc43aa4f0d6ab485d141614507cb87158a2b5a15585a4834b7062",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-3__r03c05.jpg": "0b23c06855e2a2df6c961df9485cf86cfadf329883dcea86631c5faeaeb22922",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-3__r03c05.png": "9c14394fad9d560b1fe8bad888b3d547a73269e19fb6242b28e5fc52e63262f8",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-3__r04c03.jpg": "ff865585cd31a0ddc7a11daab434d76d637162add4cbcd00f36d5fa276854321",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-3__r04c03.png": "e8221dd15f6bfeeba54eb6edef668549bd41028a71edefb1153ec15c62fdfcfc",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-3__r04c05.jpg": "07c6e247cd4b8e576bfda776a56bd092833211f96d1fe398848df07829ce05db",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-3__r04c05.png": "bd5ea3f793bfc344947fdbe40e66ec7c2d5dc4d8ecff9f0715123442ee300634",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-3__r05c03.jpg": "3d5d8cc5c8128a73f78aa07f3fcf0079774e97512fe6ed7570f4a115be27f483",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-3__r05c03.png": "ca0d6be393f6adef2bd7b8b4004149cb17c10a8f9bf995f2e54e3245023d4f02",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-3__r06c02.jpg": "9791f885d60a1925b8ae051f4db7f33ee5aeed450cfa3ee6a17c53e065c4004f",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-3__r06c02.png": "572fa620b767ec993c9e7a29f42867f2d1972e5bf7314902616e972afde17e27",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-4__r01c04.jpg": "db573752cdfd16b04e39f437b9bcfc1b182e9ea1314f2fabeb33ecadbf6d7d7c",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-4__r01c04.png": "f536ee5e4524c558da9ad725425e8c8280e4f7eeb5972c6b74c8cca626156c06",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-4__r03c01.jpg": "7156e33ec0f1b8fc4b0d09774cc53d67fa128901a263192276801b3cbb5443e2",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-4__r03c01.png": "f2dc94f696346d4668e51720913f2ada1d20be859a0ea4dabe21f26bd4b745f3",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-4__r04c03.jpg": "72d3630bfe0ad7a260a48363d068999686eeeaad452d6112d9affb1a5112ba79",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-4__r04c03.png": "bc869d6cb271680d37706b5b2d7ec9695032491d0e8cf80556f996ded31ed1c9",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-4__r04c05.jpg": "38b80762c976ad3894cb79bab8233a3bdf146a6af70c871e99e593064baffe89",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-4__r04c05.png": "2b7bec64b3f6551bbff13a24214ef4349ec783222aca5e7b7c0862dfbd12bb00",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-4__r05c01.jpg": "f46e7e4bcd4f126ba86b8b0c5b382c61e6963e1afb82fdc819baf24d8f10bf2f",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-4__r05c01.png": "9ee68801149af77c13029779ca2bebce77570bf507b35c456d73417059f73b9b",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-4__r05c04.jpg": "48b5f166abb4bd1d660ed51a459e804a22bd20c1c73ed69ba76c237c0eb060b4",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-4__r05c04.png": "d443d80f00ad063e9eac1ef909432bb39f42366177890c63dfd5690f6712251c",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-4__r05c05.jpg": "4448bd9efe335821877f073b3ccbd305aa12e44083cd9e14a36a49da4c0d0f00",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-4__r05c05.png": "3af48908a1e68dedd40dc4f8daed7bf9990906d4c10f1f330e26ecfcdf5eb48f",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-4__r06c03.jpg": "1cd5080948724df39b94684d9c09a42a8ab9cebeee51c337ce9daa2cf05d0402",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-4__r06c03.png": "789b299bb2bf895982054073e109ad2d0c61f425be32d7425c368c03532f783f",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-5__r01c04.jpg": "4325eb610f6f5e6eee64736467a4c49d80cd5b702ee791c610608d984535e01b",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-5__r01c04.png": "ea5f79526adfaf9c9a561bef57edf9e0c023e7005c5c6ce29e53cc63b58f861e",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-5__r03c01.jpg": "fef9b1df036d32069734d8154611d85dc0232460646ccd67d1dfb1bcc0ccb059",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-5__r03c01.png": "f1caa92174b635ff2ebb4e7a1a2d7d1cb268b115d90719d7ea1ac2bbdacbabf7",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-5__r04c03.jpg": "1967a4f369faf4f3af4035baa98f945cbaf0656662797dc3b2df27f3cb628bb6",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-5__r04c03.png": "967e07085efe0344b0e7d714b0903668c6adeea2bbf85a8330b9690fe1612257",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-5__r05c02.jpg": "3a75417883616e97e10c6a537de82142c791f392e951f55f3927d315607ea960",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-5__r05c02.png": "60142d1f6d551a8b543638c5b46b88a8f1882cda927300653106289b200b0768",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-5__r05c03.jpg": "8ac320cb3af5e5d6704ee62cbf08eb91ae43be9f258fa3ae0483e4ced9c927c9",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-5__r05c03.png": "fda255f5d537a8e564ebe25d0cdae802ac480c93fcd5f3f0371219967004346d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-5__r06c03.jpg": "e10915d9fd7dae851f9013ba9d989af73f57e4c989b82c46dd41566f62fb7e8a",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-5__r06c03.png": "4b3eda7c3442ccd95c518dff75fc83203b6560a14f76bfde4cf6733d7fedee90",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__10-5__r06c04.jpg": "01e62d5092c9ea6d1328e0a58f63d1141e31970b78a71427cd2ce0d47bd652ad",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__10-5__r06c04.png": "dbb3378efe9d2d651b2af85bc125410ca03414ddc3b7b0038457e53000c3b8c0",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-1__r01c02.jpg": "76b03729a2ac25fbf19ae5a1f9c88025b07365391b45e6f834182eb23b7631c3",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-1__r01c02.png": "a5a073ae76f98e3ac2f35d6f913588bd7ea06237b9f9fcd86dfb96e7d350d74b",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-1__r02c02.jpg": "c9c6d13ae5fa863131d99a25986dc865551b97c8fd3bf514e4da061537faa132",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-1__r02c02.png": "6172445941667a1ac0a0823367385a2358f12a6f8070deac534df926c5bc692e",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-1__r02c04.jpg": "499d97f51789e2aa3c53e7b03856bba8306b139298b97f97e002c110eaff99a5",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-1__r02c04.png": "ffb91b4006226be0be0275f1c148dec23f8bee4e361638b6b89af30ee988de0d",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-1__r03c02.jpg": "7a587476c96229c4b192f37c04dd7f60019a779c1d7a8010c65ec57796819eb9",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-1__r03c02.png": "69fb14ecfede2047628d6f202002baf90e8afec951caa781a9ea0d2799b0a470",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-1__r04c04.jpg": "5018da65fe0a9715892e712b1357ff3ca43cbf648dfad70bd87583e1b9755222",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-1__r04c04.png": "a1900260e84bc1c085d009f2c8182704069e3640add6ba6b0f7dbcacb7d54c03",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-1__r05c02.jpg": "c8d7e83dfcb56fd72f539aa644121e96b94c7c2dad8ce0f74ff4ff47d0f89e96",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-1__r05c02.png": "c75aefa44fdbf1e932bdb3222b9ecf2c370f79f4c573aa71560dc6c30c869304",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-1__r06c01.jpg": "dc1fc1db65668fed2d284f028be3b03d068958bfd0878a9576e553511ec497f6",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-1__r06c01.png": "1e86e69d5e74b7a463cd9656cbb4c813cf92acf56990e5271565ed8f5c9ea7d0",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-1__r06c02.jpg": "8c85a05d618c512efd8ea8f0c20ec37e7c7d18c7bc9452623a11bd25f7ea32a3",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-1__r06c02.png": "4a216c54cc453df198ddc7a9284b32e80e8aad773b6971207e96a1804d9e0313",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-2__r01c02.jpg": "c2dfa63bf72ccf9f5b4cb641d61e1a4994c01a5f614e1c2fbe1408feafc7f883",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-2__r01c02.png": "3c3dbb1b4a46114ff3404e5d44d08cfed44474ede07b824866043365aadaebdc",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-2__r03c01.jpg": "fbfe022d76f13ab90b2a4c6b39b6f7a2aebe8db5ab34e096da3bbf40d2f9a217",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-2__r03c01.png": "7f3ab48ed4b86a7a24067957d7eebd292dd6950769e1841328acdb3c7a3c14b1",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-2__r03c04.jpg": "c9825066896d40ad17ef127bdca5f4c2d9749c6d6b3fbfbb4ac26ac612ff7124",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-2__r03c04.png": "bd7bee9951ad5e260670f2edf7c47c6abbfb495c0becdbda489dd0d7cf502309",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-2__r03c05.jpg": "f15a5e59e0c7badb5377a567ade109f1a2e0b5fb0f063ce613236027703dfec1",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-2__r03c05.png": "e15d2ef62946af49918da8e6ea1608549bbdce2c6cac23afe71f135b9dcb58fe",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-2__r04c04.jpg": "7224912ed4115a5a55dfa3efd56ce9db0eed58e399e192398fc2cc2573af1c10",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-2__r04c04.png": "33d1e977e36ffc771cb9a38b51ee0cbd92c41233bd105f8f31dda52d16685716",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-2__r05c01.jpg": "978468b376593381f1193587ace7e7ef3e5f3e65e5f6ddeb2681b511bf123948",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-2__r05c01.png": "246ae27da08e69bb2aaa2d9c332d6569fafbad4ad3528cf1562025af317ce47c",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-2__r05c02.jpg": "4f3c6bbd08cb5f5e45cade688bfc86a6f540c580956b900cfa3955c5657c2a42",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-2__r05c02.png": "d39a3fc8920a8d949825fceb980e26d7bcdb4297f35cd54b9b23c5a6ae5e6eff",
+    "data_std/LiuyangLocalTarget-v3.1/test/images/2026.5.10__11-2__r06c01.jpg": "ad7c45120bcb065111e192416e8c43d8bf921269b97737add9825d3a3c669a79",
+    "data_std/LiuyangLocalTarget-v3.1/test/masks/2026.5.10__11-2__r06c01.png": "40dba67efda852ad9b4b1d2c1f8e3ed00dd06e78dd34eef6f2d6aafaa1195e01"
+  },
+  "result_sha256": {
+    "seed3100.json": "0b3d7a82e78e5e01b14efd4dac16a5a9bad0ab35a86c331ed5f1155640237cad",
+    "seed3101.json": "9f27965ca29e0f5106df111db439ce47b3d4ae6d2251e5d9e852e00c173ac3db",
+    "seed3102.json": "73717c9a99884faa2e8db661199bce3ba47d07837be9f5755bef9166b2b8d0d2"
+  },
+  "training_gate_sha256": "ec2b5e6d1fc8c7237813bd774599e938437a2414b26356120cf5b2ae9417d9ae"
+}

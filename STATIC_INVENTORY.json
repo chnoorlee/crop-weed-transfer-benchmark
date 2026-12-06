@@ -117,9 +117,12 @@
     "Archive membership, CRC and member digests",
     "Eight recorded split or cohort projections",
     "Included input hashes against the frozen protocol",
-    "Per-seed CSV fields against stored summary arrays"
+    "Per-seed CSV fields against stored summary arrays",
+    "All 24 historical and three label smoothing training configurations",
+    "Original score reproduction from 120 aggregate count matrices",
+    "Label smoothing score and paired interval reproduction from 15 additional matrices"
   ],
-  "runtime_execution": "None",
+  "runtime_execution": "Historical score verification and the label smoothing runs were executed on the original CUDA server. The standalone score verifier reads the released count files and uses no GPU.",
   "included_input_sha256": {
     "results/real/phenobench_teachers_v1/sam_faa_logit_bce_seed0/result.json": "82bfb8515d2a274688e911f700d3596f5c48155c5d25a14debea740f961e564d",
     "results/real/phenobench_teachers_v1/sam_faa_logit_bce_seed0/config.json": "352d7da88b3d25877dd3a2b76c8ee6969a613b32f964f2c81493f2c83f862a69",

@@ -2,13 +2,33 @@
 
 [Training protocol](records/matched_matrix_protocol_20261203.json) · [Seed-level scores](records/matched_per_seed.csv) · [Liuyang scores](records/liuyang_per_seed.csv) · [Dataset indices](splits) · [Citation](CITATION.cff)
 
-Version 1.0.0, 5 December 2026. The package covers the matched experiment and its independent Liuyang evaluation. Additional source files and indices document the smaller and historical comparisons. The supplied tables can be inspected without training a model. The section on required inputs explains the additional files needed to rerun the experiments.
+This release covers a matched comparison of three training methods, a separate evaluation on tobacco images from Liuyang and an exploratory label smoothing control. The counts support an independent check of the reported scores and paired differences. The original images and weights are distributed separately under their providers’ terms.
+
+## Recalculate the scores
+
+Run `python verify_scores.py` from the repository root with Python 3.11 or later. The script uses only the standard library. It reads the 120 cohort-level confusion matrices in `records/matched_confusion_matrices.csv` and checks both per-seed tables and the corresponding JSON summaries. Use `--records PATH` to specify another records directory.
+
+Rows denote the true class and columns the prediction. The script computes the mean IoU of background, crop and weed, the fraction of weed pixels missed and the fraction of crop pixels classified as weed. The external mean weights CropAndWeed, WeedMap and WeedsGalore equally. Liuyang is reported separately.
+
+Run `python verify_scores.py --smoothing` to include the 15 matrices in `records/ls_confusion_matrices.csv` and check both `ls_primary_summary.json` and `ls_liuyang_summary.json`. This comparison uses seeds 3100–3102 for all four methods. The main comparison uses seeds 3100–3107.
+
+The unadjusted 95% Student's t intervals use the sample standard deviation of paired seed differences within fixed cohorts. The script exits with a nonzero status for missing records or score discrepancies larger than 1e-8 percentage points. These aggregate checks cannot verify per-image predictions or the Liuyang stage breakdown.
+
+See [the matrix notes](records/MATCHED_MATRICES.md) for details on how 50,352 image records were checked against the cohort definitions and aggregated for the original 24 runs.
 
 ## Main experiment
 
 The frozen design in records/matched_matrix_protocol_20261203.json specifies three student recipes, eight paired seeds (3100 through 3107), 60 epochs and 21,120 successful updates per run. The supervised, uniform logit distillation and channel-wise distillation students use the same PhenoBench training and validation lists. The three-cohort mean gives equal weight to CropAndWeed, WeedMap and WeedsGalore. Liuyang is evaluated separately.
 
-The matched completion receipt and results summary identify the 24 runs. The Liuyang checkpoint manifest lists the same model and seed pairs with terminal checkpoint digests. The Liuyang protocol, separate summary and original test manifest accompany them. The archived teacher configuration, result, dataset manifest and checkpoint replay record are under results/real/phenobench_teachers_v1/sam_faa_logit_bce_seed0. The complete matched server run directories and their individual configuration files were unavailable for this distribution. The shared settings come directly from the frozen protocol and training entry point.
+The matched completion receipt and results summary identify the 24 runs. The Liuyang checkpoint manifest lists the same model and seed pairs with terminal checkpoint digests. The Liuyang protocol, separate summary and original test manifest accompany them. The archived teacher configuration, result, dataset manifest and checkpoint replay record are under results/real/phenobench_teachers_v1/sam_faa_logit_bce_seed0. The [24 individual training configurations](records/matched_configs) retain the training parameters. Server paths and source file maps were removed from these copies.
+
+## Label smoothing control
+
+The [addendum](code/revision/label_smoothing_20261205/PROTOCOL.md) was specified after the eight-seed results had been examined. It uses the first three seeds of that comparison. Only the supervised cross-entropy target changes, mixing the one-hot label with a uniform distribution in proportions of 0.9 and 0.1. Each smoothed student uses the same initial parameters and example order as its supervised counterpart. See the [runner instructions](code/revision/label_smoothing_20261205/README.md) for the historical inputs and checks.
+
+The released smoothing records contain the three training configurations, 15 aggregate matrices, their provenance and both score summaries. The server-side audit checked all 6,294 image records, terminal checkpoint identities and class support. A separate verifier recalculated the scores and paired intervals.
+
+The [frozen protocol](records/ls_protocol.json) retains the server's original clock reading. At launch the host reported 19 October 2026 and the coordinating computer reported 6 December 2026 UTC. The protocol and source digests were recorded before training. Use the run sequence and elapsed process times for this comparison. The host timestamp does not establish a calendar date for registration.
 
 ## Per-seed results
 
@@ -53,6 +73,6 @@ Each CSV in splits preserves the stored row order within each split or cohort. R
 
 ## Scope and checks
 
-LICENSE contains the repository's MIT notice for original project contributions. Each data provider retains its own terms. Obtain imagery, masks, annotation archives, pretrained tensors, model weights and historical checkpoints from authorized sources. None is embedded here. Additional historical analysis, third-party code and complete raw experiment logs fall outside this release. The archive has undergone static source and metadata checks only. No model, training, inference or numerical analysis was run during packaging.
+LICENSE contains the repository's MIT notice for original project contributions. Each data provider retains its own terms. Obtain imagery, masks, annotation archives, pretrained tensors, model weights and historical checkpoints from authorized sources. None is embedded here. Additional historical analysis, third-party code and complete raw experiment logs fall outside this release. The original training runs have not been repeated for this distribution. The public score check uses aggregate counts and needs no external data or GPU.
 
 SHA256SUMS.txt covers all other members. Verify from the extracted root with sha256sum -c SHA256SUMS.txt.
