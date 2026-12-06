@@ -1,0 +1,33 @@
+{
+  "status": "validated_training_matrix",
+  "runs": 24,
+  "epochs_per_run": 60,
+  "successful_updates_per_run": 21120,
+  "protocol_sha256": "b71afe6b3e1c2725c2960cf31dbe2ef8f2ca04633832c8a938bf1476e3e94c0a",
+  "source_result_sha256": {
+    "student_supervised/seed3100": "4193aff4cdebd6ca39b6ee27bb3578ccf3d43580ed8314f1c2adc8c45b55ab4d",
+    "student_kd_uniform/seed3100": "7fffaa868ca5087ac942dac4a7bfb9b428714759136351ff92574253f21a84ea",
+    "student_kd_cwd/seed3100": "a19684543fe64a978c4c106dd1f6d50126261083eb2c4baa71e41f0f73478602",
+    "student_supervised/seed3101": "399ee4a31369b9ae954228ea31c1226c978567491196885397bfac4082e03c42",
+    "student_kd_uniform/seed3101": "8ff34d227f5c019f008e649e79dd36ebc8463ac78971c8b49a290983bffb71f5",
+    "student_kd_cwd/seed3101": "43b36dcbe790947575dd61b72b9809799da285746f8e209b8ac340bb03e23abc",
+    "student_supervised/seed3102": "c64dce9ea9793c0e1e67fa3cf75a48c9b5d713a6f99014ef51ef849e7362483f",
+    "student_kd_uniform/seed3102": "ddc0102cdf23f88ff3402acf004b336e4fc73737382ac27cd85d6095e11e2c42",
+    "student_kd_cwd/seed3102": "14ee9036c9a2f1686bf30eda82366520811c1fe4dd706270c89f9b052a04a46f",
+    "student_supervised/seed3103": "daef7914087f6b45740eb5e8349336b2aae2931f8b7276e0dcf9c5e75a36b837",
+    "student_kd_uniform/seed3103": "58f8e9da20d7ba89be16bc6653c305d303eb16d4eb229b9f7d30a6956cf9fba9",
+    "student_kd_cwd/seed3103": "15585556cb51a7dae6cdd12dc100f2c284aa3e42a5b79b537d6445ff20777efd",
+    "student_supervised/seed3104": "2ee96889ea763a148939b7aa46f570e423125d66f7c99c98523028498f50a224",
+    "student_kd_uniform/seed3104": "ca72e61377c773208357f2b10d09343f1de27ea6a918ed0256a5d2206724de1f",
+    "student_kd_cwd/seed3104": "c677e41c92aeffc01c3bf76cf64e5f514b11ad5bd5f774b44b416425798aa78f",
+    "student_supervised/seed3105": "9b397daac13b1ff9e654ad5b40e11314d9b68aa4ec3b30fe1277723ef0893533",
+    "student_kd_uniform/seed3105": "77c5a3d5011bcc428cdf2a8f75b6678e5b5aa5f09ed4efd343ade4b28052bb05",
+    "student_kd_cwd/seed3105": "9a8964c6ecd5cba4616cd6f05332ead91d6dd4cc7ff2b1ca7efab54eddec4277",
+    "student_supervised/seed3106": "a7d48ec6682cd801b98e0ec787dc6f603da561ce248d7a3271a095fb78baaf49",
+    "student_kd_uniform/seed3106": "0d5ab81a74878271d6c48fa0fd9f4b57f3929b9385d8eae86aab01d868baf1f4",
+    "student_kd_cwd/seed3106": "456b7aead4c747577b8a14726535e4d7f64128d50720cd9188e9951430c672f6",
+    "student_supervised/seed3107": "00eb7cbb0fd9b35d20b9ed78c480302c167ca8538e82c8a2c21f302000c6e85d",
+    "student_kd_uniform/seed3107": "0dfc5a3f7bacaeb0b7482aad9a33300c23d846ba51a4984312b23a9dccc911af",
+    "student_kd_cwd/seed3107": "c04dc7c9e681a5cc9eb80420f888d8d7a40ce6ce5c3a72166fa7a65e3db1095c"
+  }
+}

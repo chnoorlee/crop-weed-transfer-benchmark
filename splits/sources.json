@@ -1,0 +1,79 @@
+{
+  "phenobench": {
+    "records": {
+      "results/real/phenobench_teachers_v1/sam_faa_logit_bce_seed0/dataset_manifest.json": "217983c5a63959995b7095cb8f0260601ff9e6b32baf94c79a69b2c4a00874f0"
+    },
+    "projection": "splits keys and corresponding image fields, in recorded order",
+    "count": 2179,
+    "split_counts": {
+      "train": 1407,
+      "val": 772
+    }
+  },
+  "cwfid": {
+    "records": {
+      "results/real/cwfid_pilot_v1/student_supervised_seed0/dataset_manifest.json": "d727436e6afbceafa4bc707e8147e01d7fd19b010183d1499d2d730e5584fd58"
+    },
+    "projection": "splits keys and corresponding image fields, in recorded order",
+    "count": 60,
+    "split_counts": {
+      "train": 40,
+      "test": 20
+    }
+  },
+  "cropandweed": {
+    "records": {
+      "data/CropAndWeedTransfer-v1/cohort.json": "301a7561a784899a8b7989bce9b140b4d576bb741033322cb2e87ae9c485e3ef"
+    },
+    "projection": "source_annotations entries, fields id and session only",
+    "count": 605
+  },
+  "weedmap": {
+    "records": {
+      "results/real/weedmap_transfer_data_v1/cohort.json": "8ed854e0bc5efecf6a7d363fd8079cf3ae36c3399a445fd3ecf6ab2e59dd95e7"
+    },
+    "projection": "frames with archived included=true, fields id and collection",
+    "count": 557
+  },
+  "weedsgalore": {
+    "records": {
+      "results/diagnostics/weedsgalore_audit_v1/manifest.json": "785fdf57fe9184a14478696d5d2eb5703fd9917ab556ff15cbb51b41decec83a",
+      "results/real/weedsgalore_transfer_data_v1/cohort.json": "dc0419800acaded5b242f4b408b6185cc740feaa41512dd15235aa2b93a93b49"
+    },
+    "projection": "split_order keys and values, test order checked against transfer frames",
+    "count": 156,
+    "split_counts": {
+      "train": 104,
+      "val": 26,
+      "test": 26
+    }
+  },
+  "acre": {
+    "records": {
+      "results/real/acre_semantic_masks_v2/manifest.json": "0f9818bc5ac82f9fb3d557d540b0676f9fcf1f57212a64b5e704670e8c683c03"
+    },
+    "projection": "samples with archived included=true, fields id and batch",
+    "count": 997
+  },
+  "uav_sorghum_v5": {
+    "records": {
+      "data/UAVSorghum_v5/manifest.json": "66bef9ab79e643189ac164fcb4670aa7ba6883047cf8bd5e805d6c84df654643"
+    },
+    "projection": "frames, fields capture_id, original_subset and growth_stage",
+    "count": 21
+  },
+  "liuyang": {
+    "records": {
+      "Liuyang_Dataset_Manifests_v1.0.0.zip/dataset_manifests/train_manifest.csv": "ed586fa2269d2c78594e289f520f26a52ff5b2856243915a0abfb6aca6c12119",
+      "Liuyang_Dataset_Manifests_v1.0.0.zip/dataset_manifests/val_manifest.csv": "6487ad11b64c7f6b91a3467f92d4827e0c9a20ae73a59709dd52e98d19120b6a",
+      "Liuyang_Dataset_Manifests_v1.0.0.zip/dataset_manifests/test_manifest.csv": "95de8c752dc73858d90e6359b3dc93f76e79c1695f9852bba82161495c456e25"
+    },
+    "projection": "official split, image_id, stage and original_image fields, test file checked against the evaluated manifest",
+    "count": 1018,
+    "split_counts": {
+      "train": 759,
+      "val": 121,
+      "test": 138
+    }
+  }
+}

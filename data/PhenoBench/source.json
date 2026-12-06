@@ -1,0 +1,15 @@
+{
+  "dataset": "PhenoBench-v110",
+  "source_url": "https://www.phenobench.org/data/PhenoBench-v110.zip",
+  "md5": "5168bba762053725890478432cdbdb1d",
+  "archive_bytes": 7630658167,
+  "counts": {
+    "train/images": 1407,
+    "train/semantics": 1407,
+    "val/images": 772,
+    "val/semantics": 772
+  },
+  "license": "CC-BY-SA-4.0",
+  "test_extracted": false,
+  "verified_at_utc": "2026-10-13T12:33:52.659009+00:00"
+}

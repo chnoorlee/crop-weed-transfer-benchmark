@@ -1,0 +1,7 @@
+# Additional distributions referenced by the supplied sources.
+# Versions were not locked by the campaign.
+PyYAML
+torchmetrics
+requests
+# Test modules only
+pytest

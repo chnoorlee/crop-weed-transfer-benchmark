@@ -1,0 +1,4 @@
+# Optional official SegFormer implementation used by the public-data baseline.
+# Install after the project's PyTorch dependencies.
+transformers==5.8.0
+huggingface-hub>=1.0

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software release and the relevant original data sources."
+title: "Crop–weed segmentation across datasets: training code, split identifiers and paired results"
+authors:
+  - family-names: "Li"
+    given-names: "Yongzhi"
+    affiliation: "Wenzhou-Kean University"
+version: "1.0.0"
+date-released: "2026-12-05"
+repository-code: "https://github.com/chnoorlee/crop-weed-transfer-benchmark"
+type: software
+keywords:
+  - semantic segmentation
+  - weed mapping
+  - knowledge distillation
+  - cross-dataset transfer

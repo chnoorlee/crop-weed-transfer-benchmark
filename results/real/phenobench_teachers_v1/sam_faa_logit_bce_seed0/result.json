@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "evidence_kind": "measured_public_data",
+  "scope": "supervised_baseline",
+  "dataset": "phenobench",
+  "model": "sam_faa_logit_bce",
+  "seed": 0,
+  "epochs": 30,
+  "train_size": 1407,
+  "eval_size": 772,
+  "eval_split": "val",
+  "classes": [
+    "background",
+    "crop",
+    "weed"
+  ],
+  "metrics": {
+    "mIoU": 0.8338389005783838,
+    "per_class_IoU": [
+      0.9896819277953692,
+      0.9215670188023944,
+      0.5902677551373875
+    ],
+    "confusion_matrix": [
+      [
+        724072628,
+        3017149,
+        799530
+      ],
+      [
+        2851501,
+        74339961,
+        143192
+      ],
+      [
+        880744,
+        315104,
+        3080863
+      ]
+    ],
+    "valid_pixels": 809500672
+  },
+  "checkpoint_sha256": "96b1cf632a7b5b6d40f96ed2cdbc06268b1406e8fb20da651279d21c66f6ac1c",
+  "config_sha256": "352d7da88b3d25877dd3a2b76c8ee6969a613b32f964f2c81493f2c83f862a69",
+  "manifest_sha256": "217983c5a63959995b7095cb8f0260601ff9e6b32baf94c79a69b2c4a00874f0",
+  "parameters": 92050959,
+  "distillation_evaluated": false,
+  "jetson_evaluated": false,
+  "finished_utc": "2026-10-13T17:32:30.818271+00:00"
+}

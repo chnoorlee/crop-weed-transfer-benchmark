@@ -1,0 +1,17 @@
+# SegField Dependencies
+# Install: pip install -r requirements.txt
+
+torch>=2.1.0
+torchvision>=0.16.0
+segment-anything>=1.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+tqdm>=4.65.0
+Pillow>=10.0.0
+defusedxml>=0.7.1
+matplotlib>=3.7.0
+
+# For TensorRT export (optional, requires NVIDIA SDK)
+# tensorrt>=8.6.0
+# onnx>=1.14.0
+# onnxruntime>=1.15.0

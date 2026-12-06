@@ -1,0 +1,2567 @@
+{
+  "status": "complete",
+  "training_gate": {
+    "status": "validated_training_matrix",
+    "runs": 24,
+    "epochs_per_run": 60,
+    "successful_updates_per_run": 21120,
+    "protocol_sha256": "b71afe6b3e1c2725c2960cf31dbe2ef8f2ca04633832c8a938bf1476e3e94c0a",
+    "source_result_sha256": {
+      "student_supervised/seed3100": "4193aff4cdebd6ca39b6ee27bb3578ccf3d43580ed8314f1c2adc8c45b55ab4d",
+      "student_kd_uniform/seed3100": "7fffaa868ca5087ac942dac4a7bfb9b428714759136351ff92574253f21a84ea",
+      "student_kd_cwd/seed3100": "a19684543fe64a978c4c106dd1f6d50126261083eb2c4baa71e41f0f73478602",
+      "student_supervised/seed3101": "399ee4a31369b9ae954228ea31c1226c978567491196885397bfac4082e03c42",
+      "student_kd_uniform/seed3101": "8ff34d227f5c019f008e649e79dd36ebc8463ac78971c8b49a290983bffb71f5",
+      "student_kd_cwd/seed3101": "43b36dcbe790947575dd61b72b9809799da285746f8e209b8ac340bb03e23abc",
+      "student_supervised/seed3102": "c64dce9ea9793c0e1e67fa3cf75a48c9b5d713a6f99014ef51ef849e7362483f",
+      "student_kd_uniform/seed3102": "ddc0102cdf23f88ff3402acf004b336e4fc73737382ac27cd85d6095e11e2c42",
+      "student_kd_cwd/seed3102": "14ee9036c9a2f1686bf30eda82366520811c1fe4dd706270c89f9b052a04a46f",
+      "student_supervised/seed3103": "daef7914087f6b45740eb5e8349336b2aae2931f8b7276e0dcf9c5e75a36b837",
+      "student_kd_uniform/seed3103": "58f8e9da20d7ba89be16bc6653c305d303eb16d4eb229b9f7d30a6956cf9fba9",
+      "student_kd_cwd/seed3103": "15585556cb51a7dae6cdd12dc100f2c284aa3e42a5b79b537d6445ff20777efd",
+      "student_supervised/seed3104": "2ee96889ea763a148939b7aa46f570e423125d66f7c99c98523028498f50a224",
+      "student_kd_uniform/seed3104": "ca72e61377c773208357f2b10d09343f1de27ea6a918ed0256a5d2206724de1f",
+      "student_kd_cwd/seed3104": "c677e41c92aeffc01c3bf76cf64e5f514b11ad5bd5f774b44b416425798aa78f",
+      "student_supervised/seed3105": "9b397daac13b1ff9e654ad5b40e11314d9b68aa4ec3b30fe1277723ef0893533",
+      "student_kd_uniform/seed3105": "77c5a3d5011bcc428cdf2a8f75b6678e5b5aa5f09ed4efd343ade4b28052bb05",
+      "student_kd_cwd/seed3105": "9a8964c6ecd5cba4616cd6f05332ead91d6dd4cc7ff2b1ca7efab54eddec4277",
+      "student_supervised/seed3106": "a7d48ec6682cd801b98e0ec787dc6f603da561ce248d7a3271a095fb78baaf49",
+      "student_kd_uniform/seed3106": "0d5ab81a74878271d6c48fa0fd9f4b57f3929b9385d8eae86aab01d868baf1f4",
+      "student_kd_cwd/seed3106": "456b7aead4c747577b8a14726535e4d7f64128d50720cd9188e9951430c672f6",
+      "student_supervised/seed3107": "00eb7cbb0fd9b35d20b9ed78c480302c167ca8538e82c8a2c21f302000c6e85d",
+      "student_kd_uniform/seed3107": "0dfc5a3f7bacaeb0b7482aad9a33300c23d846ba51a4984312b23a9dccc911af",
+      "student_kd_cwd/seed3107": "c04dc7c9e681a5cc9eb80420f888d8d7a40ce6ce5c3a72166fa7a65e3db1095c"
+    }
+  },
+  "external_files_sha256": {
+    "cropandweed/student_supervised/seed3100": "d69b37ec04c72a9aba9d4d7228d57e62081d194bd0d2a7cfaa36870dbffe5518",
+    "weedmap/student_supervised/seed3100": "88ebf138b1f0ce6741f1d7594e7b22f9cb918bf94519880d2e987e034d696753",
+    "weedsgalore/student_supervised/seed3100": "798983c8c286917df63f0625d42a9dc8d7207821fbc4b64bb3fc77c80b7066cd",
+    "cropandweed/student_kd_uniform/seed3100": "c8b4710b0580585b1dde395002369f0eea686b8e9c61fba47a020a13f668fc50",
+    "weedmap/student_kd_uniform/seed3100": "f8e63205988897569363dc6a988b734b90d5fec7dcc44d6e84a5562fd42345d9",
+    "weedsgalore/student_kd_uniform/seed3100": "e7227dc33cd393ab26f78b24edd94e1bce7c5762f0179a4c9927a0e9716ba969",
+    "cropandweed/student_kd_cwd/seed3100": "9964ebfe04b5bc19dc20bf187929c9e60e4912d5c4817f6086341d5e70e10927",
+    "weedmap/student_kd_cwd/seed3100": "f4b9dfcfca09e36516be0e982184ba9cef078e52302d27e0d94cb6dc625767f7",
+    "weedsgalore/student_kd_cwd/seed3100": "df84f5fc4fb40f0d18b72916bbbc9bfa4b0138fe75fc6852ac127d66632e041e",
+    "cropandweed/student_supervised/seed3101": "6e091414759d8fd3fe71855886b1a02f70cd1462987e441a759510e5c7995dab",
+    "weedmap/student_supervised/seed3101": "2b26b6c7b61fb1d03c84e1f9848dbcbd5f8d203f24c1875feb8ab9ab56abb289",
+    "weedsgalore/student_supervised/seed3101": "66e3aae27165bcd7271abd7e27896431c52272088814fde95aa0ee0d7dbd5f67",
+    "cropandweed/student_kd_uniform/seed3101": "38017b4f45c16bcc34806551100040319f8de78f68316dd69df9218926130bc6",
+    "weedmap/student_kd_uniform/seed3101": "c109b22f67daadb7ffb2c81a7cbe864b0a823c6e02d009db9fe242e786e2434c",
+    "weedsgalore/student_kd_uniform/seed3101": "bf352073e4ef413778046a7e2f711cd1e75720523f3f54e1498efc3fd39f71b3",
+    "cropandweed/student_kd_cwd/seed3101": "6d86b991b6d01a08da07ebb172ab6f358eaca46d379467e67edabe472a314fb6",
+    "weedmap/student_kd_cwd/seed3101": "10a963732890fea7205b830ac77b22b6ee350305a9bf9b766db190583faff272",
+    "weedsgalore/student_kd_cwd/seed3101": "2d15f29f1edc1bc24316dd75fd2aaf9ec645c784bfcccbdc4d4754150d173655",
+    "cropandweed/student_supervised/seed3102": "414e363df2469ca11e4137ba90121f5cd37ec8c7823853563a9c15b3aa42b631",
+    "weedmap/student_supervised/seed3102": "3e999fcdbf1b85e6483b5e09fd498315da3cfc50a39925c0c130a7e0bc9d4549",
+    "weedsgalore/student_supervised/seed3102": "4bd4ebf19f5753ab589c60ceaa85bf8ab58c3b7d5c2be6ba5708c24864c990eb",
+    "cropandweed/student_kd_uniform/seed3102": "1ce45b73bf24b6f964675d7113813b8204d63166366596dbf1640f3a7c594dc5",
+    "weedmap/student_kd_uniform/seed3102": "5b294b559b57d252f0e359273d1f90fdc71055ac639e905c0223e7fec7a6e860",
+    "weedsgalore/student_kd_uniform/seed3102": "8e226a5cde6394fa52549b3ebaa2af1b88c0a52a946a30cb59ca684b3881ccc6",
+    "cropandweed/student_kd_cwd/seed3102": "51fc344dd32bcd1b90bc7388e9c36b8cd9915ce78573d930a1d1849c865967d5",
+    "weedmap/student_kd_cwd/seed3102": "2fe60fb956c8e425ac3fb222713c0fd9a0da14ce4de2da3bf4b15864f47ce984",
+    "weedsgalore/student_kd_cwd/seed3102": "0d9a4667f82992cb5e6c04f16a4280e0a3a48ce3fdc0798323c690080abe2c03",
+    "cropandweed/student_supervised/seed3103": "db1b80ccefd42c291d4fbd86c82c42505beb2f5a78ddaf5a8b4ad4b86116302f",
+    "weedmap/student_supervised/seed3103": "0733059a4e03952eb759ed3ec9ae5d94121c3358812bfed82b96817d8e845ba8",
+    "weedsgalore/student_supervised/seed3103": "21e176fa50d8cba1db2d88e0bdc3f045012d92b84765cee6eadb9ea8d6bc864d",
+    "cropandweed/student_kd_uniform/seed3103": "5a3007a18f0d5fb5236bccfb726d5272e8819f6c17796a9f8816d665e7083e80",
+    "weedmap/student_kd_uniform/seed3103": "5cc2880ae9726240e4b54969aafdb5ded7a8cf46bf90cfd43bb1dbbea3dd91d5",
+    "weedsgalore/student_kd_uniform/seed3103": "4185ffc0b48e4ed668764381ad89ee871a425f57f11677d68aea4767cd2a85fb",
+    "cropandweed/student_kd_cwd/seed3103": "41bd433a0bb3e8f22b218a3259e45cae2e71572febb893135b65c7c11710de37",
+    "weedmap/student_kd_cwd/seed3103": "1ffa4a40afe28f0fce31668ec05b35225d13a49c5aaa7c40274a2087258c3eee",
+    "weedsgalore/student_kd_cwd/seed3103": "07a3386fe5da6f6ca4421f2f8dbdd25e6499e83d73a6d3e83a870e7d3af4fc57",
+    "cropandweed/student_supervised/seed3104": "e1177848fad6a6b3306e2d797c5152c4a33e97e37df2e13e29b81a9f700a2bf4",
+    "weedmap/student_supervised/seed3104": "787015aa077573bb7e35a17a86f8744c668badea189b14dce39d8ad103957f2a",
+    "weedsgalore/student_supervised/seed3104": "4ef58b8096bd5a8403bee530d78b80f3e74eb04bdd124953c4c8ef3ba6975658",
+    "cropandweed/student_kd_uniform/seed3104": "d2ff1a1960447d958a591565dbc3c805835f82945088a0e3189c88db0e82b4d4",
+    "weedmap/student_kd_uniform/seed3104": "6e4717fc36330eda39b159e2d0f086be29c3dfdba3c2bf235842e09fcd1b7c71",
+    "weedsgalore/student_kd_uniform/seed3104": "9eb98333aa20a23e1b4025b10f63aba9358112d7c159a423c331bf0e8401424a",
+    "cropandweed/student_kd_cwd/seed3104": "80ccf5551fe9201db1dbe6be31cfaa6d1877237e011bfd60f8d9fa8afa34ef97",
+    "weedmap/student_kd_cwd/seed3104": "9b1af6509b8c43429584e5857180a26a63fd88fe728c730bcf1a395ae96cf846",
+    "weedsgalore/student_kd_cwd/seed3104": "c9018ef5d3516ebf929ed7126f0d8336b5cb58e8163a80f2f42685b07e0844f0",
+    "cropandweed/student_supervised/seed3105": "8f74ea3c0ea5635097cc0ad2f337d6031c9566ef123081fe7363429d28458efd",
+    "weedmap/student_supervised/seed3105": "96f496a8894067b97f96df128e1a8391bbe8099c68c14419a17018b447be9478",
+    "weedsgalore/student_supervised/seed3105": "e8a7796eddf90939d9eac9e0e77d7ef84b756a8b8f6f4bbda906f043f8ef30eb",
+    "cropandweed/student_kd_uniform/seed3105": "bfe6cb9ac6f072ab720422bdeb4f386bf3ad5d2c664cae0fa23e095df672cfac",
+    "weedmap/student_kd_uniform/seed3105": "76b1df91446f6de34c6852c69c140f02627ce7e62ff0dcb591b830e70b230e50",
+    "weedsgalore/student_kd_uniform/seed3105": "4f7f8a67c342d3b5b626c5e90e139efb781ed94e9db6b0af2701f051b2553ae2",
+    "cropandweed/student_kd_cwd/seed3105": "c29610e9401eabd9a8ec5c2bba997d9ec4ee72fc90b01879e39df79ebc7a5713",
+    "weedmap/student_kd_cwd/seed3105": "1b9c04ace1d3d155cba9bff86efb24fbe11d0fff1b6cca208b63e9c7b89ea73d",
+    "weedsgalore/student_kd_cwd/seed3105": "0c38a9f202df57da079b947c2aee0d388807d3b9c0eeed80147ab3fa154d39ef",
+    "cropandweed/student_supervised/seed3106": "5bfae667ee34eb20fab7e2215fd590c7a6eb29c15c4e5ad375152fe4ddf5cdd1",
+    "weedmap/student_supervised/seed3106": "36cbcc938a7e081d88bed2d693d22ad785005307e11ce49cc44db703738c4079",
+    "weedsgalore/student_supervised/seed3106": "d8200471b9c82fd8fbe5bed033c819971ce2cfa0818c23c66c100dd3415845c6",
+    "cropandweed/student_kd_uniform/seed3106": "41fec55ff3dddb343e92721e2665bf893b1b0d36b81e3b1a8f5ef4a73793e9fd",
+    "weedmap/student_kd_uniform/seed3106": "9490bdd95d1df2e2be0cac4178ce2f3fdb5d491e4fb851a49c22f63f8fe8749f",
+    "weedsgalore/student_kd_uniform/seed3106": "7ce4a0a9844645cd50a400925e46e60172f4d7d6924c2750830670aaf4f10e50",
+    "cropandweed/student_kd_cwd/seed3106": "5cf8083e1a153dbaa3a161358ba07d358142456ec657ff3accc817aa9fa8b926",
+    "weedmap/student_kd_cwd/seed3106": "8ea10c8a6636ac45b1e70e01e004755af06c032eb77e28fefbcf4564bfac46ef",
+    "weedsgalore/student_kd_cwd/seed3106": "e2afbfd418c47973f46c68dc9cb918f7cada4caa7d12b6271de3b9f6fa10e648",
+    "cropandweed/student_supervised/seed3107": "d6664720cc65a752fdebb099ad3a47c5c615e7344771fd1d566cfcb7e1050a5d",
+    "weedmap/student_supervised/seed3107": "5880d1a7daad949448c2540ad30b451a0a9aa487c20e64aed2f971bf4f2c46c7",
+    "weedsgalore/student_supervised/seed3107": "9300a43a96b4723c847e81d5ebc172dc67b25965f6f25f2c24b9887307013c6c",
+    "cropandweed/student_kd_uniform/seed3107": "68350b7c7ee25881553ce4f421eb22f44c1fe0eb3aa1a8aaa88cf4fae7ad5cea",
+    "weedmap/student_kd_uniform/seed3107": "9ffdaeca4dac29e4bacd8aa1638cb5a52f543bf2b919a9b4f2c9d00a9a2ec8d7",
+    "weedsgalore/student_kd_uniform/seed3107": "e89d46f39e309a3e62f2b8460f6a04d6370e456712355f32f65783a711287328",
+    "cropandweed/student_kd_cwd/seed3107": "5ad84327bd61f487fc0da87b905c5362aadeb5183d5283047297343edfcb1e69",
+    "weedmap/student_kd_cwd/seed3107": "d209148e122aab5e25db320c799e58518dd718ea8e5cebde32660fca5339f810",
+    "weedsgalore/student_kd_cwd/seed3107": "2a70fafa36b755e8287bddefbc9979043eadd50c96a13de3b1278c52397c9923"
+  },
+  "external_runtime": {
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "training_process_wall_time": {
+    "student_supervised/seed3100": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 4941.572676347103,
+          "receipt_sha256": "59fa01a592ccac171df4f7390c8c3edf592e432c0fa8c55cfe33f2bd39d57d69",
+          "log_sha256": "c26ec0dccb0e48425f6fee3de0d1cda80da1352e504877efd8ba1c3504f342fc"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 4941.572676347103,
+      "total_process_wall_seconds": 4941.572676347103,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_uniform/seed3100": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 11298.936180425808,
+          "receipt_sha256": "984a2ea87efb05c17bb92c58fc66d25bfa6b826e4342047efe148754c7fef2e7",
+          "log_sha256": "b705d566df308c04de543082475a8aedfa0d83a12cb31b95e8859b7ee633796a"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 11298.936180425808,
+      "total_process_wall_seconds": 11298.936180425808,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_cwd/seed3100": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 11240.767499689013,
+          "receipt_sha256": "de76ce57110407dcd078951761ea9e1e4a30318a475f72770f604fa063c53091",
+          "log_sha256": "44acab3c1372535c84bfe1f5263be58124a1f70a139a9d97976c4ec83bd4571d"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 11240.767499689013,
+      "total_process_wall_seconds": 11240.767499689013,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_supervised/seed3101": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 4868.178921386134,
+          "receipt_sha256": "55b1bcb1e89396b822dff361d4ff7c35b89dfa7bad5009f1c6601f10c4e7f12e",
+          "log_sha256": "ddcf76e70833063a64aea058a7283425374aae6db62a9f0d9aa403db7483f508"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 4868.178921386134,
+      "total_process_wall_seconds": 4868.178921386134,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_uniform/seed3101": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 11180.766173349693,
+          "receipt_sha256": "0283e1a0dd564e9dcab939cf3320f1fcf320f41fceb3ce20e567644e57b9ab30",
+          "log_sha256": "4a30788f1ad9879350afb3d8c5a6659a6ab2b1de82987a7b812e79208eef90ad"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 11180.766173349693,
+      "total_process_wall_seconds": 11180.766173349693,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_cwd/seed3101": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 9275.674935504794,
+          "receipt_sha256": "4e8b81023ee237d10e8b8a326262617082df53b0fddc5ae9997b40ba9d273b3c",
+          "log_sha256": "8acd76127302d17d3b88a7877b582016ef0f45917a1ed8cb5f2fea377cf3f357"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 9275.674935504794,
+      "total_process_wall_seconds": 9275.674935504794,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_supervised/seed3102": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 4877.566685270984,
+          "receipt_sha256": "6f4972ad7bcc7689f02b1ad1c917740456d6511c603c458721fdbc058376d66b",
+          "log_sha256": "53d4f6ba1864287335b833ba2f673aa275963a305168e600abc970b319c79a49"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 4877.566685270984,
+      "total_process_wall_seconds": 4877.566685270984,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_uniform/seed3102": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 6916.548635464627,
+          "receipt_sha256": "d420d6a4471f705384a3b114dfb5bcb2a1289f11f1695cc78a04875b84f1fadc",
+          "log_sha256": "f25ac97d9f751d7ac27e42915341152b83e4a10bdd2932052b21eeb0e4d38a31"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 6916.548635464627,
+      "total_process_wall_seconds": 6916.548635464627,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_cwd/seed3102": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 8569.266844707076,
+          "receipt_sha256": "bfb96448fe11054e0a305da5a582665e72cb950c353396cf9e05a0f6436516b0",
+          "log_sha256": "05867510f68bc6a2e2a256273fbffcdb8c795d4bec40e9e9b4a1768611c4f4de"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 8569.266844707076,
+      "total_process_wall_seconds": 8569.266844707076,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_supervised/seed3103": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 3644.740142542869,
+          "receipt_sha256": "5d284b9d7046463e27a628b5d409ebaa273b50e5955a2c2c9d0b8c62af8a8634",
+          "log_sha256": "72362330e1e2d21321fea49ef3554bb088434d8c3c4dc924a12eccac7336a4dd"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 3644.740142542869,
+      "total_process_wall_seconds": 3644.740142542869,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_uniform/seed3103": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 8041.005497802049,
+          "receipt_sha256": "92d5d605310698e1719c5ad15d8e159fb609464003c6f687024e05ac92c22256",
+          "log_sha256": "6e9e4771f607ed771f98724299ff33f1859c39522719c0633510bd24a0a1c792"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 8041.005497802049,
+      "total_process_wall_seconds": 8041.005497802049,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_cwd/seed3103": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 6599.403150439728,
+          "receipt_sha256": "a48fe47826a7005536112a12ee26c1c5fee0a2e32a39f7141baec6723980b748",
+          "log_sha256": "092db7510f484fb1a210a301ebe563d3e3187d231cccc7f91559227eb5c199a0"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 6599.403150439728,
+      "total_process_wall_seconds": 6599.403150439728,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_supervised/seed3104": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 3660.4057767102495,
+          "receipt_sha256": "eb4eff9c6c77e6967288bdf2b6c6b0a9442a2c0f19c26e54bb8dd6cf48ba372f",
+          "log_sha256": "ee240d5a2c0da814c5b7559d890fc352898e772d6ba7424fd85d9c861b3ff991"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 3660.4057767102495,
+      "total_process_wall_seconds": 3660.4057767102495,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_uniform/seed3104": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 8304.021379132755,
+          "receipt_sha256": "e47aee8e33e0da749f02b5851396fa4e9116459eaa99274309a16cee3d42f40b",
+          "log_sha256": "2dc3fe245b3c841b241c3bc78a10afb8581dc4caf63f23098bd52ef1ecb78737"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 8304.021379132755,
+      "total_process_wall_seconds": 8304.021379132755,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_cwd/seed3104": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 7622.66088592913,
+          "receipt_sha256": "5e313192acfc396d7ddf609783dc135de970c834980080feda9f5aa0b28efd79",
+          "log_sha256": "b1acca5f1a215c121722ca07216514645f8198af9509364d869c1d13e2f67dd8"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 7622.66088592913,
+      "total_process_wall_seconds": 7622.66088592913,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_supervised/seed3105": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 3718.140978637617,
+          "receipt_sha256": "9951ce605eff11d1b173e8f11ed0e9154602fc9592c14858c810b54053736db7",
+          "log_sha256": "06420bf280d58a98af0d69cd0242a1fa7c07e1960abff8f3205f21ec54202c65"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 3718.140978637617,
+      "total_process_wall_seconds": 3718.140978637617,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_uniform/seed3105": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 7251.790601530578,
+          "receipt_sha256": "8a67571b954ea932e953a8336c02522025c7a6ae316af8ad46781a6a64577675",
+          "log_sha256": "20b76582644378d95d2373dd321a23098f28d32b97201b9e2a4da74056b28f38"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 7251.790601530578,
+      "total_process_wall_seconds": 7251.790601530578,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_cwd/seed3105": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 7257.703582643997,
+          "receipt_sha256": "233e72bbed6430cb6f0288b30ea1742a1f23f553ef7b002a9aabcb1ced0c647a",
+          "log_sha256": "f3c7911a41aef763a04da9d93991d1c3717d841cfd6dccdbb263f7b91b825c59"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 7257.703582643997,
+      "total_process_wall_seconds": 7257.703582643997,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_supervised/seed3106": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 3716.9221349009313,
+          "receipt_sha256": "d38b064fac16d62d07bef5e401fbc266ccc7c02c91f4200dc61b3c151fc05c77",
+          "log_sha256": "5b0a31a9e31f01f2a461ab8facf4562fb63ab2e85aa43e45c7e0fad595425d49"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 3716.9221349009313,
+      "total_process_wall_seconds": 3716.9221349009313,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_uniform/seed3106": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 6198.873779940885,
+          "receipt_sha256": "2db184fea4d23261b8518974b133c1d0879e4c672aff0fc4d1819008fe955e89",
+          "log_sha256": "c92f7193c294fc3e7b2551ecbde06c26f54725122f8f2ad2266a6799f2f31b10"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 6198.873779940885,
+      "total_process_wall_seconds": 6198.873779940885,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_cwd/seed3106": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 7241.249010337982,
+          "receipt_sha256": "6da6006767888392571bada5ae351067109da601c4a04b088d185f9e8693faad",
+          "log_sha256": "0cab527c4da8ce83188d8563751a968fe30c998f84338c6e39a1183b9c889120"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 7241.249010337982,
+      "total_process_wall_seconds": 7241.249010337982,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_supervised/seed3107": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 3672.7995855659246,
+          "receipt_sha256": "443e895533afb64af14a725d83da93dbfeb6c18e48c10f15328f7fe7ab02b22e",
+          "log_sha256": "e2265df1616c5a8b7c7f3ae443dc771d28365eb9b305d80e332fab0f21257f56"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 3672.7995855659246,
+      "total_process_wall_seconds": 3672.7995855659246,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_uniform/seed3107": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 6661.345864411909,
+          "receipt_sha256": "f947b22a85f05ffbd9fc603c5f85802883bc055b5891365f5def7491a475b805",
+          "log_sha256": "0cad53ec639405fabb27988216670d1353858d7014dd7bcf18be866f0c17d349"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 6661.345864411909,
+      "total_process_wall_seconds": 6661.345864411909,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    },
+    "student_kd_cwd/seed3107": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "completed",
+          "resume": false,
+          "process_wall_seconds": 7140.36416107323,
+          "receipt_sha256": "035551bd31ed38d52e26231a69d861300386d7bfc0ce6cc8f4e4ab94bc03997a",
+          "log_sha256": "8ab22c8491cdc29ee5d700100588c149d92d7dd6ac59db1f995ade9c8f7d54c4"
+        }
+      ],
+      "all_attempt_durations_recorded": true,
+      "known_process_wall_seconds": 7140.36416107323,
+      "total_process_wall_seconds": 7140.36416107323,
+      "timing_scope": "all retained training attempts, including failed attempts; setup and final source scoring included",
+      "timing_limitation": "host process wall time; not GPU kernel time, FLOPs or equal compute"
+    }
+  },
+  "arm_summaries": {
+    "student_supervised": {
+      "source": {
+        "mIoU_percent": {
+          "mean": 86.5956044459,
+          "sd": 0.12935536683348484,
+          "ci95_low": 86.48746065290212,
+          "ci95_high": 86.70374823889787,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            86.58853863514283,
+            86.52766673275336,
+            86.58793230418814,
+            86.58456500484517,
+            86.45264552776408,
+            86.87246674178213,
+            86.49069888656753,
+            86.66032173415668
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 24.70014632739972,
+          "sd": 0.4837402780959017,
+          "ci95_low": 24.295729334276572,
+          "ci95_high": 25.10456332052287,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            24.930466426185916,
+            25.370547600714662,
+            24.6221219998265,
+            24.414836541445048,
+            24.829243781027056,
+            23.977958763171046,
+            25.232123470582884,
+            24.223872036244675
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 0.14158335796006793,
+          "sd": 0.01754379292920751,
+          "ci95_low": 0.12691638002651107,
+          "ci95_high": 0.1562503358936248,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            0.1314753409254278,
+            0.11471442026494358,
+            0.14537596560527705,
+            0.14036139606960676,
+            0.17719481876779328,
+            0.139924334568045,
+            0.14647249860327816,
+            0.13714808887617186
+          ]
+        }
+      },
+      "cropandweed": {
+        "mIoU_percent": {
+          "mean": 51.975950118387885,
+          "sd": 4.12635909046237,
+          "ci95_low": 48.5262275886044,
+          "ci95_high": 55.42567264817137,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            53.65312894694834,
+            46.8482091480403,
+            46.597745308405,
+            58.13122991997234,
+            48.81859799519638,
+            54.97776644190442,
+            53.76940988322704,
+            53.01151330340926
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 72.86580104274529,
+          "sd": 4.525627444538558,
+          "ci95_low": 69.08228181560945,
+          "ci95_high": 76.64932026988113,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            78.96599723872328,
+            72.94432484967392,
+            74.8879139644304,
+            75.75251603175468,
+            63.38694660926118,
+            73.17017730303195,
+            72.89852308027686,
+            70.92000926481008
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 2.7709672896491533,
+          "sd": 0.9981574546997949,
+          "ci95_low": 1.936486774439464,
+          "ci95_high": 3.6054478048588425,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            2.1593053083555565,
+            2.6100517794453912,
+            2.1703641690663846,
+            2.1223554196540433,
+            5.160375268692461,
+            2.7359243867116714,
+            2.4885308248321647,
+            2.7208311604355533
+          ]
+        }
+      },
+      "weedmap": {
+        "mIoU_percent": {
+          "mean": 38.50608354221866,
+          "sd": 3.247461828063084,
+          "ci95_low": 35.791137511764056,
+          "ci95_high": 41.22102957267327,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            45.105234119629664,
+            37.00566694024132,
+            37.7443340972899,
+            35.12885103717547,
+            40.88396688560662,
+            38.997811426688564,
+            35.40651344607731,
+            37.77629038504042
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 47.52875548599108,
+          "sd": 10.354848804113104,
+          "ci95_low": 38.871885245440126,
+          "ci95_high": 56.18562572654203,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            65.4466461364702,
+            38.22303775134801,
+            52.13975834625837,
+            49.859116160451016,
+            30.61353581170584,
+            44.42429283016606,
+            52.05154080977941,
+            47.47211604174973
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 70.49668833187096,
+          "sd": 15.20318686423914,
+          "ci95_low": 57.78650603792103,
+          "ci95_high": 83.20687062582088,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            37.74983825208958,
+            82.36130250389127,
+            76.65273969023251,
+            79.67028181268904,
+            69.16365098880921,
+            76.21784639495462,
+            82.20534603967461,
+            59.95250097262678
+          ]
+        }
+      },
+      "weedsgalore": {
+        "mIoU_percent": {
+          "mean": 55.187118271256665,
+          "sd": 2.226969072755448,
+          "ci95_low": 53.32532553461079,
+          "ci95_high": 57.04891100790254,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            54.80765830159584,
+            54.254853972035484,
+            54.2650581173841,
+            56.8942944859811,
+            55.672874622306736,
+            59.46603464815399,
+            51.9698359079858,
+            54.16633611461025
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 51.706609135299935,
+          "sd": 8.040854747561651,
+          "ci95_low": 44.984286338552806,
+          "ci95_high": 58.428931932047064,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            59.606504758303906,
+            54.04717277107852,
+            57.49261919893169,
+            47.20374228736455,
+            42.70326364140971,
+            38.789226846004716,
+            60.71161380109244,
+            53.098729778213965
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 29.265080258327302,
+          "sd": 6.4736162215117234,
+          "ci95_low": 23.85300165854202,
+          "ci95_high": 34.677158858112584,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            20.38052362194174,
+            26.165018624219524,
+            25.844521263767184,
+            33.25454886512849,
+            40.90307366615752,
+            34.46472117265589,
+            26.469437521772917,
+            26.63879733097516
+          ]
+        }
+      },
+      "macro": {
+        "mIoU_percent": {
+          "mean": 48.55638397728774,
+          "sd": 2.0739485290555075,
+          "ci95_low": 46.822519616614166,
+          "ci95_high": 50.29024833796131,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            51.18867378939128,
+            46.03624335343903,
+            46.20237917435967,
+            50.05145848104297,
+            48.45847983436991,
+            51.14720417224899,
+            47.04858641243005,
+            48.31804660101998
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 57.36705522134544,
+          "sd": 6.7907548782693725,
+          "ci95_low": 51.68984206945322,
+          "ci95_high": 63.04426837323766,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            68.0063827111658,
+            55.07151179070015,
+            61.50676383654015,
+            57.605124826523415,
+            45.567915354125574,
+            52.127898993067575,
+            61.88722589704957,
+            57.163618361591254
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 34.177578626615805,
+          "sd": 6.360326589598605,
+          "ci95_low": 28.86021252931362,
+          "ci95_high": 39.49494472391799,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            20.09655572746229,
+            37.04545763585206,
+            34.889208374355356,
+            38.34906203249052,
+            38.409033307886396,
+            37.80616398477406,
+            37.0544381287599,
+            29.770709821345832
+          ]
+        }
+      }
+    },
+    "student_kd_uniform": {
+      "source": {
+        "mIoU_percent": {
+          "mean": 85.67290422194209,
+          "sd": 0.16041861985643435,
+          "ci95_low": 85.53879089952315,
+          "ci95_high": 85.80701754436103,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            85.51608675209846,
+            85.43427383302749,
+            85.73784045824334,
+            85.87087138631112,
+            85.6342148168157,
+            85.5909148880859,
+            85.7131592163321,
+            85.8858724246226
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 26.997703375327443,
+          "sd": 0.8281683485414674,
+          "ci95_low": 26.30533730931525,
+          "ci95_high": 27.690069441339638,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            27.297869788255507,
+            28.537537373930576,
+            26.956415806445655,
+            26.37129326718593,
+            26.792364506275966,
+            27.415623828685174,
+            26.925738026254287,
+            25.68478440558644
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 0.139992382974908,
+          "sd": 0.010391159164766607,
+          "ci95_low": 0.13130515651317878,
+          "ci95_high": 0.1486796094366372,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            0.14675309725960628,
+            0.1315516327259963,
+            0.130557253155875,
+            0.1313214642429253,
+            0.16171663482195187,
+            0.14028251810630718,
+            0.13916400272509138,
+            0.1385924607615106
+          ]
+        }
+      },
+      "cropandweed": {
+        "mIoU_percent": {
+          "mean": 60.16395692699841,
+          "sd": 1.3922618516651246,
+          "ci95_low": 58.99999689061944,
+          "ci95_high": 61.327916963377376,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            61.85114409952392,
+            59.84971136754149,
+            58.89832398726077,
+            60.852678627083506,
+            57.70639270523457,
+            61.08211631620818,
+            59.702489027318734,
+            61.36879928581611
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 75.0830455111087,
+          "sd": 2.5231478549734225,
+          "ci95_low": 72.97364111598579,
+          "ci95_high": 77.1924499062316,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            76.47760095918034,
+            75.72776445582866,
+            76.4596390357331,
+            74.07472250985522,
+            71.30894962486602,
+            78.83224789725143,
+            71.87269515141607,
+            75.91074445473868
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 2.3353885972603305,
+          "sd": 0.3081881523516513,
+          "ci95_low": 2.0777368540959453,
+          "ci95_high": 2.5930403404247158,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            2.7201263011456494,
+            2.4955332303703264,
+            1.9257237755243657,
+            1.9716661425739972,
+            2.730295553123066,
+            2.1542688778738506,
+            2.3759641937906797,
+            2.309530703680709
+          ]
+        }
+      },
+      "weedmap": {
+        "mIoU_percent": {
+          "mean": 37.50553274479803,
+          "sd": 1.6521078696094924,
+          "ci95_low": 36.12433600101541,
+          "ci95_high": 38.886729488580656,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            40.53622444438512,
+            38.931188627096176,
+            36.816069324573064,
+            36.128070116722014,
+            35.81895519685717,
+            37.654048589977805,
+            36.010538713873565,
+            38.149166944899356
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 35.936228816650676,
+          "sd": 12.048865266872586,
+          "ci95_low": 25.86312537164764,
+          "ci95_high": 46.00933226165371,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            41.407387163776626,
+            52.060098344609955,
+            26.151708135218517,
+            24.66829693620535,
+            25.42707816972865,
+            44.60944318053204,
+            23.99110805090511,
+            49.17471055222916
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 89.53401244534419,
+          "sd": 8.77688604586561,
+          "ci95_low": 82.19635208424067,
+          "ci95_high": 96.8716728064477,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            81.33323675829376,
+            72.34598191296205,
+            95.06706311331645,
+            94.23352272432075,
+            97.25036192718548,
+            91.95273201924044,
+            96.83294993653858,
+            87.25625117089595
+          ]
+        }
+      },
+      "weedsgalore": {
+        "mIoU_percent": {
+          "mean": 59.046661895094,
+          "sd": 2.2496175410310113,
+          "ci95_low": 57.16593456512689,
+          "ci95_high": 60.927389225061106,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            55.668033101338835,
+            58.79191225038642,
+            60.49157502828792,
+            62.520136489483725,
+            59.17839133360393,
+            60.703913951191105,
+            58.58299712492896,
+            56.43633588153109
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 42.74338543468293,
+          "sd": 10.104647216248624,
+          "ci95_low": 34.295688956211656,
+          "ci95_high": 51.1910819131542,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            55.07887602667546,
+            48.89287983975416,
+            36.75659043190758,
+            25.175771665768366,
+            35.309189197885914,
+            44.56113394846712,
+            42.402199358051305,
+            53.77044300895349
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 32.814467936865235,
+          "sd": 8.743664246499876,
+          "ci95_low": 25.504581695085655,
+          "ci95_high": 40.124354178644815,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            26.876222633116274,
+            22.049468070852427,
+            35.87212262507704,
+            48.231637055497494,
+            41.9685398075944,
+            29.12827933649543,
+            31.781761663584962,
+            26.607712302703863
+          ]
+        }
+      },
+      "macro": {
+        "mIoU_percent": {
+          "mean": 52.23871718896348,
+          "sd": 0.8017752846542426,
+          "ci95_low": 51.56841627654691,
+          "ci95_high": 52.90901810138004,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            52.685133881749294,
+            52.52427074834136,
+            52.06865611337392,
+            53.16696174442975,
+            50.901246411898555,
+            53.14669295245903,
+            51.43200828870709,
+            51.984767370748855
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 51.254219920814094,
+          "sd": 7.491832497225191,
+          "ci95_low": 44.990891211788465,
+          "ci95_high": 57.51754862983972,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            57.65462138321081,
+            58.893580880064256,
+            46.45597920095307,
+            41.30626370394298,
+            44.01507233082686,
+            56.00094167541687,
+            46.08866752012416,
+            59.61863267197378
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 41.56128965982325,
+          "sd": 5.3912418726235725,
+          "ci95_low": 37.054098660743804,
+          "ci95_high": 46.0684806589027,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            36.97652856418523,
+            32.29699440472827,
+            44.288303171305955,
+            48.14560864079741,
+            47.31639909596765,
+            41.07842674453658,
+            43.66355859797141,
+            38.724498059093506
+          ]
+        }
+      }
+    },
+    "student_kd_cwd": {
+      "source": {
+        "mIoU_percent": {
+          "mean": 85.01457461263509,
+          "sd": 0.1641866210057189,
+          "ci95_low": 84.87731116242261,
+          "ci95_high": 85.15183806284756,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            84.79900676251785,
+            85.03712805158929,
+            85.02647424425639,
+            85.31552823158304,
+            84.91158797251241,
+            84.88001647102483,
+            85.1610871584912,
+            84.98576800910567
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 26.321073600717934,
+          "sd": 0.9638503922629965,
+          "ci95_low": 25.515274507465065,
+          "ci95_high": 27.126872693970803,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            27.98683380756848,
+            26.466062354926486,
+            25.92487544751095,
+            25.164828766778957,
+            26.744570769453443,
+            27.02726464332053,
+            25.092249628277433,
+            26.161903387907202
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 0.18755951245349853,
+          "sd": 0.020294253923352053,
+          "ci95_low": 0.17059309158471037,
+          "ci95_high": 0.2045259333222867,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            0.1828455843353227,
+            0.15160732470594618,
+            0.19618630478388124,
+            0.18081415351001634,
+            0.2145234916289921,
+            0.2089205700719887,
+            0.17231472969414202,
+            0.193263940897699
+          ]
+        }
+      },
+      "cropandweed": {
+        "mIoU_percent": {
+          "mean": 61.89049599404738,
+          "sd": 1.9484027251925742,
+          "ci95_low": 60.26159055202604,
+          "ci95_high": 63.51940143606871,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            63.681258114555426,
+            58.18481129087772,
+            61.32450503020421,
+            61.562822759874614,
+            64.23219959899498,
+            62.67284026015895,
+            62.970075529586715,
+            60.49545536812643
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 73.63927359801625,
+          "sd": 3.1587326728383553,
+          "ci95_low": 70.99850699768804,
+          "ci95_high": 76.28004019834445,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            74.10608207531746,
+            80.49298781041655,
+            70.07259705342707,
+            73.48134321579741,
+            74.62354896724617,
+            71.34035460606391,
+            73.22313205079296,
+            71.7741430050684
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 2.1493185466572573,
+          "sd": 0.4937381303346234,
+          "ci95_low": 1.736543139891175,
+          "ci95_high": 2.56209395342334,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            2.1269982534952336,
+            1.3726963978457172,
+            3.1218217949842253,
+            2.040740344838451,
+            1.850819925058798,
+            2.268174942380765,
+            2.0735173058920435,
+            2.3397794087628228
+          ]
+        }
+      },
+      "weedmap": {
+        "mIoU_percent": {
+          "mean": 38.55089810309293,
+          "sd": 1.2837507292258281,
+          "ci95_low": 37.477655635302746,
+          "ci95_high": 39.62414057088312,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            38.700704156374044,
+            40.1923588359638,
+            37.48704278150998,
+            36.281919084103464,
+            38.60772173358615,
+            38.3711668269114,
+            40.13094962250649,
+            38.63532178378815
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 43.55372633319097,
+          "sd": 10.397494415322814,
+          "ci95_low": 34.86120346945302,
+          "ci95_high": 52.24624919692893,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            40.381823796019916,
+            54.326267648929694,
+            60.64890564115062,
+            32.86763780884518,
+            30.044755512807317,
+            40.25105519925451,
+            48.62099466948395,
+            41.28837038903657
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 82.82001866098707,
+          "sd": 11.10846205132785,
+          "ci95_low": 73.53311197894729,
+          "ci95_high": 92.10692534302686,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            89.42381069825282,
+            65.20211841627938,
+            71.59095458619888,
+            92.47579588070782,
+            95.54162552294926,
+            87.13571574176201,
+            73.52068279775445,
+            87.669445643992
+          ]
+        }
+      },
+      "weedsgalore": {
+        "mIoU_percent": {
+          "mean": 57.75982851466918,
+          "sd": 2.2049752673586704,
+          "ci95_low": 55.91642305948127,
+          "ci95_high": 59.603233969857094,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            58.219609119548934,
+            56.566930707558406,
+            55.37350291792026,
+            60.291885825491384,
+            54.48758361135703,
+            60.35950407839393,
+            57.381465406207056,
+            59.39814645087646
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 45.233324819602764,
+          "sd": 8.94817601488581,
+          "ci95_low": 37.75246246073305,
+          "ci95_high": 52.71418717847248,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            45.970726174291485,
+            57.38904664988054,
+            53.923489047454325,
+            34.01181732617912,
+            32.83833028984225,
+            45.55462597237529,
+            51.3589120659003,
+            40.81965103089881
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 37.77996623522792,
+          "sd": 15.056820399175912,
+          "ci95_low": 25.192149368295834,
+          "ci95_high": 50.367783102160004,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            41.145322507168316,
+            19.526757242007665,
+            30.301471179355254,
+            39.98124179328456,
+            70.0485033630785,
+            26.90462791757108,
+            33.89554358603318,
+            40.43626229332476
+          ]
+        }
+      },
+      "macro": {
+        "mIoU_percent": {
+          "mean": 52.73374087060317,
+          "sd": 0.8804213597384914,
+          "ci95_low": 51.997690194012115,
+          "ci95_high": 53.46979154719423,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            53.53385713015947,
+            51.648033611466644,
+            51.39501690987815,
+            52.712209223156485,
+            52.44250164797939,
+            53.801170388488096,
+            53.49416351943342,
+            52.84297453426368
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 54.14210825026999,
+          "sd": 6.5579314024502615,
+          "ci95_low": 48.6595403952091,
+          "ci95_high": 59.624676105330884,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            53.48621068187629,
+            64.06943403640892,
+            61.54833058067734,
+            46.786932783607234,
+            45.83554492329858,
+            52.382011925897906,
+            57.73434626205907,
+            51.29405480833459
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 40.91643448095741,
+          "sd": 8.134219811170487,
+          "ci95_low": 34.116056537684,
+          "ci95_high": 47.716812424230824,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            44.23204381963879,
+            28.70052401871092,
+            35.00474918684612,
+            44.83259267294361,
+            55.81364960369552,
+            38.769506200571286,
+            36.49658122989322,
+            43.481829115359865
+          ]
+        }
+      }
+    }
+  },
+  "paired_kd_minus_supervised": {
+    "student_kd_uniform": {
+      "source": {
+        "mIoU_percent": {
+          "mean": -0.9227002239579001,
+          "sd": 0.20114452164766783,
+          "ci95_low": -1.0908612523265506,
+          "ci95_high": -0.7545391955892494,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -1.0724518830443657,
+            -1.0933928997258704,
+            -0.850091845944803,
+            -0.7136936185340517,
+            -0.8184307109483768,
+            -1.2815518536962287,
+            -0.7775396702354271,
+            -0.7744493095340772
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 2.2975570479277185,
+          "sd": 0.6922948988160504,
+          "ci95_low": 1.7187840285799765,
+          "ci95_high": 2.8763300672754606,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            2.3674033620695916,
+            3.1669897732159136,
+            2.3342938066191543,
+            1.9564567257408818,
+            1.9631207252489098,
+            3.4376650655141283,
+            1.6936145556714024,
+            1.4609123693417665
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": -0.001590974985159952,
+          "sd": 0.012496681575408319,
+          "ci95_low": -0.012038462233145848,
+          "ci95_high": 0.008856512262825944,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            0.015277756334178466,
+            0.016837212461052714,
+            -0.014818712449402055,
+            -0.009039931826681474,
+            -0.015478183945841412,
+            0.000358183538262169,
+            -0.0073084958781867715,
+            0.0014443718853387466
+          ]
+        }
+      },
+      "cropandweed": {
+        "mIoU_percent": {
+          "mean": 8.188006808610524,
+          "sd": 3.378736590594983,
+          "ci95_low": 5.363312330197278,
+          "ci95_high": 11.01270128702377,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            8.198015152575579,
+            13.001502219501191,
+            12.300578678855764,
+            2.721448707111165,
+            8.887794710038193,
+            6.104349874303757,
+            5.933079144091693,
+            8.35728598240685
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 2.217244468363398,
+          "sd": 3.7923327629750574,
+          "ci95_low": -0.9532250632655592,
+          "ci95_high": 5.387713999992355,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -2.4883962795429397,
+            2.7834396061547437,
+            1.5717250713027084,
+            -1.67779352189946,
+            7.922003015604837,
+            5.662070594219486,
+            -1.0258279288607923,
+            4.9907351899286
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": -0.43557869238882285,
+          "sd": 0.8716003633255293,
+          "ci95_low": -1.164254831429023,
+          "ci95_high": 0.2930974466513774,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            0.5608209927900929,
+            -0.11451854907506487,
+            -0.24464039354201894,
+            -0.1506892770800461,
+            -2.4300797155693954,
+            -0.5816555088378208,
+            -0.11256663104148501,
+            -0.4113004567548444
+          ]
+        }
+      },
+      "weedmap": {
+        "mIoU_percent": {
+          "mean": -1.0005507974206251,
+          "sd": 2.574565363373931,
+          "ci95_low": -3.1529413053044317,
+          "ci95_high": 1.1518397104631815,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -4.569009675244544,
+            1.9255216868548573,
+            -0.9282647727168367,
+            0.9992190795465419,
+            -5.0650116887494505,
+            -1.3437628367107592,
+            0.6040252677962528,
+            0.37287655985893764
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": -11.592526669340405,
+          "sd": 16.130863436059997,
+          "ci95_low": -25.078265985838293,
+          "ci95_high": 1.893212647157485,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -24.03925897269358,
+            13.837060593261945,
+            -25.98805021103985,
+            -25.190819224245665,
+            -5.186457641977192,
+            0.18515035036597993,
+            -28.060432758874303,
+            1.702594510479429
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 19.037324113473233,
+          "sd": 15.341579436554179,
+          "ci95_low": 6.211442733669783,
+          "ci95_high": 31.86320549327668,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            43.58339850620418,
+            -10.015320590929221,
+            18.414323423083943,
+            14.56324091163171,
+            28.08671093837627,
+            15.734885624285823,
+            14.627603896863974,
+            27.30375019826917
+          ]
+        }
+      },
+      "weedsgalore": {
+        "mIoU_percent": {
+          "mean": 3.859543623837335,
+          "sd": 2.2451194889638524,
+          "ci95_low": 1.9825767595049488,
+          "ci95_high": 5.7365104881697215,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            0.860374799742992,
+            4.5370582783509334,
+            6.226516910903818,
+            5.625842003502626,
+            3.505516711297197,
+            1.2378793030371114,
+            6.613161216943162,
+            2.26999976692084
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": -8.963223700617013,
+          "sd": 10.304219716871371,
+          "ci95_low": -17.577766964990857,
+          "ci95_high": -0.3486804362431659,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -4.527628731628447,
+            -5.154292931324363,
+            -20.73602876702411,
+            -22.027970621596182,
+            -7.394074443523799,
+            5.771907102462407,
+            -18.309414443041135,
+            0.6717132307395275
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 3.549387678537933,
+          "sd": 6.980044844514217,
+          "ci95_low": -2.2860758453895587,
+          "ci95_high": 9.384851202465423,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            6.495699011174533,
+            -4.115550553367097,
+            10.027601361309856,
+            14.977088190369003,
+            1.065466141436879,
+            -5.336441836160461,
+            5.312324141812045,
+            -0.031085028271295556
+          ]
+        }
+      },
+      "macro": {
+        "mIoU_percent": {
+          "mean": 3.6823332116757452,
+          "sd": 1.7968674099660875,
+          "ci95_low": 2.1801144635495047,
+          "ci95_high": 5.184551959801986,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            1.4964600923580136,
+            6.488027394902325,
+            5.866276939014249,
+            3.1155032633867776,
+            2.4427665775286442,
+            1.9994887802100365,
+            4.3834218762770405,
+            3.666720769728876
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": -6.112835300531338,
+          "sd": 9.165505570897242,
+          "ci95_low": -13.775389715115104,
+          "ci95_high": 1.5497191140524276,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -10.35176132795499,
+            3.8220690893641063,
+            -15.050784635587085,
+            -16.298861122580433,
+            -1.5528430232987134,
+            3.8730426823492934,
+            -15.798558376925406,
+            2.4550143103825235
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 7.383711033207449,
+          "sd": 6.2053300998409515,
+          "ci95_low": 2.1959252441218284,
+          "ci95_high": 12.57149682229307,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            16.87997283672294,
+            -4.748463231123793,
+            9.3990947969506,
+            9.79654660830689,
+            8.90736578808125,
+            3.272262759762519,
+            6.609120469211511,
+            8.953788237747673
+          ]
+        }
+      }
+    },
+    "student_kd_cwd": {
+      "source": {
+        "mIoU_percent": {
+          "mean": -1.581029833264905,
+          "sd": 0.23670560804949914,
+          "ci95_low": -1.7789206738613685,
+          "ci95_high": -1.3831389926684416,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -1.789531872624977,
+            -1.4905386811640682,
+            -1.561458059931752,
+            -1.2690367732621297,
+            -1.541057555251669,
+            -1.9924502707573026,
+            -1.3296117280763298,
+            -1.6745537250510125
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 1.6209272733182116,
+          "sd": 1.1035152443890082,
+          "ci95_low": 0.6983654416716768,
+          "ci95_high": 2.5434891049647463,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            3.0563673813825645,
+            1.0955147542118233,
+            1.3027534476844487,
+            0.7499922253339086,
+            1.9153269884263864,
+            3.049305880149486,
+            -0.13987384230545175,
+            1.9380313516625272
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 0.04597615449343059,
+          "sd": 0.013513856852354109,
+          "ci95_low": 0.03467828743295352,
+          "ci95_high": 0.057274021553907664,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            0.05137024340989488,
+            0.0368929044410026,
+            0.0508103391786042,
+            0.040452757440409576,
+            0.037328672861198814,
+            0.06899623550394368,
+            0.025842231090863865,
+            0.056115852021527135
+          ]
+        }
+      },
+      "cropandweed": {
+        "mIoU_percent": {
+          "mean": 9.914545875659496,
+          "sd": 3.9425219872269524,
+          "ci95_low": 6.618515010352618,
+          "ci95_high": 13.210576740966374,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            10.028129167607084,
+            11.336602142837421,
+            14.726759721799205,
+            3.4315928399022724,
+            15.413601603798604,
+            7.695073818254528,
+            9.200665646359674,
+            7.483942064717169
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": 0.7734725552709483,
+          "sd": 5.789213017543536,
+          "ci95_low": -4.06643064716652,
+          "ci95_high": 5.6133757577084165,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -4.859915163405816,
+            7.548662960742632,
+            -4.815316911003322,
+            -2.2711728159572715,
+            11.236602357984985,
+            -1.8298226969680371,
+            0.3246089705160955,
+            0.8541337402583196
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": -0.6216487429918962,
+          "sd": 1.2445211481194844,
+          "ci95_low": -1.6620944602304142,
+          "ci95_high": 0.41879697424662177,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -0.032307054860322815,
+            -1.237355381599674,
+            0.9514576259178407,
+            -0.08161507481559216,
+            -3.3095553436336633,
+            -0.46774944433090626,
+            -0.4150135189401212,
+            -0.38105175167273053
+          ]
+        }
+      },
+      "weedmap": {
+        "mIoU_percent": {
+          "mean": 0.04481456087427649,
+          "sd": 3.4055608903948227,
+          "ci95_low": -2.8023055933797036,
+          "ci95_high": 2.8919347151282566,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -6.404529963255619,
+            3.1866918957224826,
+            -0.2572913157799235,
+            1.1530680469279915,
+            -2.276245152020465,
+            -0.6266445997771655,
+            4.72443617642918,
+            0.8590313987477316
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": -3.9750291528001105,
+          "sd": 13.038487985836925,
+          "ci95_low": -14.875477895377415,
+          "ci95_high": 6.925419589777193,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -25.06482234045029,
+            16.103229897581684,
+            8.509147294892252,
+            -16.991478351605835,
+            -0.568780298898524,
+            -4.173237630911551,
+            -3.430546140295462,
+            -6.1837456527131565
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 12.323330329116125,
+          "sd": 22.67148596755627,
+          "ci95_low": -6.630506264195333,
+          "ci95_high": 31.277166922427583,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            51.67397244616324,
+            -17.15918408761189,
+            -5.061785104033632,
+            12.80551406801878,
+            26.37797453414005,
+            10.917869346807393,
+            -8.684663241920163,
+            27.716944671365226
+          ]
+        }
+      },
+      "weedsgalore": {
+        "mIoU_percent": {
+          "mean": 2.57271024341252,
+          "sd": 2.257351661091954,
+          "ci95_low": 0.6855170272640652,
+          "ci95_high": 4.459903459560975,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            3.411950817953091,
+            2.312076735522922,
+            1.1084448005361622,
+            3.397591339510285,
+            -1.1852910109497046,
+            0.8934694302399393,
+            5.411629498221259,
+            5.231810336266207
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": -6.473284315697173,
+          "sd": 7.837430466122641,
+          "ci95_low": -13.0255401571938,
+          "ci95_high": 0.07897152579945477,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -13.63577858401242,
+            3.3418738788020192,
+            -3.569130151477367,
+            -13.191924961185428,
+            -9.864933351567466,
+            6.765399126370575,
+            -9.352701735192142,
+            -12.279078747315154
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 8.51488597690061,
+          "sd": 12.606450132111725,
+          "ci95_low": -2.024370081026431,
+          "ci95_high": 19.05414203482765,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            20.764798885226575,
+            -6.638261382211859,
+            4.456949915588069,
+            6.726692928156069,
+            29.145429696920978,
+            -7.560093255084812,
+            7.42610606426026,
+            13.7974649623496
+          ]
+        }
+      },
+      "macro": {
+        "mIoU_percent": {
+          "mean": 4.177356893315432,
+          "sd": 1.5291956141565075,
+          "ci95_low": 2.898917366616196,
+          "ci95_high": 5.455796420014668,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            2.3451833407681875,
+            5.611790258027611,
+            5.192637735518481,
+            2.660750742113514,
+            3.9840218136094805,
+            2.6539662162391053,
+            6.445577107003373,
+            4.524927933243703
+          ]
+        },
+        "weed_miss_percent": {
+          "mean": -3.224946971075445,
+          "sd": 7.343268328193916,
+          "ci95_low": -9.364072926586392,
+          "ci95_high": 2.914178984435501,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            -14.520172029289512,
+            8.997922245708772,
+            0.041566744137185196,
+            -10.81819204291618,
+            0.2676295691730033,
+            0.2541129328303313,
+            -4.152879634990498,
+            -5.869563553256661
+          ]
+        },
+        "crop_to_weed_percent": {
+          "mean": 6.738855854341614,
+          "sd": 10.84347393732256,
+          "ci95_low": -2.326515220406548,
+          "ci95_high": 15.804226929089776,
+          "seeds": [
+            3100,
+            3101,
+            3102,
+            3103,
+            3104,
+            3105,
+            3106,
+            3107
+          ],
+          "values": [
+            24.135488092176498,
+            -8.344933617141141,
+            0.11554081249076376,
+            6.48353064045309,
+            17.40461629580912,
+            0.9633422157972262,
+            -0.5578568988666746,
+            13.711119294014033
+          ]
+        }
+      }
+    }
+  },
+  "source_mean_winner": "student_supervised",
+  "retrospective_selection": {
+    "cropandweed": {
+      "external_mean_oracle": "student_kd_cwd",
+      "regret_points": 9.914545875659492
+    },
+    "weedmap": {
+      "external_mean_oracle": "student_kd_cwd",
+      "regret_points": 0.04481456087427205
+    },
+    "weedsgalore": {
+      "external_mean_oracle": "student_kd_uniform",
+      "regret_points": 3.8595436238373324
+    },
+    "macro": {
+      "external_mean_oracle": "student_kd_cwd",
+      "regret_points": 4.177356893315434
+    }
+  },
+  "tie_break": "registered recipe order for exact ties",
+  "interval_scope": "unadjusted two-sided 95% Student t, df=7; seeds on fixed cohorts",
+  "selection_scope": "observed ranking and oracle regret on previously examined cohorts",
+  "units": {
+    "arm_summaries": "percent",
+    "contrasts_and_regret": "percentage points"
+  }
+}
