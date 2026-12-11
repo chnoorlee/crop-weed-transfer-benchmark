@@ -1,0 +1,113 @@
+{
+  "trial_id": "cropandweed-g4-draw0000",
+  "selection_groups": [
+    "ave-0312",
+    "ave-0463",
+    "ave-0466",
+    "ave-0503"
+  ],
+  "test_groups": [
+    "ave-0007",
+    "ave-0032",
+    "ave-0037",
+    "ave-0042",
+    "ave-0065",
+    "ave-0083",
+    "ave-0084",
+    "ave-0088",
+    "ave-0092",
+    "ave-0118",
+    "ave-0199",
+    "ave-0202",
+    "ave-0203",
+    "ave-0204",
+    "ave-0225",
+    "ave-0228",
+    "ave-0301",
+    "ave-0315",
+    "ave-0319",
+    "ave-0322",
+    "ave-0323",
+    "ave-0355",
+    "ave-0358",
+    "ave-0362",
+    "ave-0364",
+    "ave-0365",
+    "ave-0464",
+    "ave-0465",
+    "ave-0479",
+    "ave-0480",
+    "ave-0481",
+    "ave-0486",
+    "ave-0487",
+    "ave-0506",
+    "ave-0516",
+    "ave-0519",
+    "ave-0522",
+    "ave-0523",
+    "ave-0525",
+    "ave-0546",
+    "ave-0553",
+    "ave-0571",
+    "ave-0605",
+    "ave-0606"
+  ],
+  "selection_image_count": 52,
+  "test_image_count": 553,
+  "cohort_sha256": "301a7561a784899a8b7989bce9b140b4d576bb741033322cb2e87ae9c485e3ef",
+  "verification_sha256": "c8bd5639e73acdf74dd0d019b78482de1ab8ed8eccf565f0a8b86a4df9488aed",
+  "selected": "student_kd_all_boundaries",
+  "sources": {
+    "student_supervised_seed0": {
+      "checkpoint_sha256": "73b45ed269850501ea5eb7caaea10e91a1f1bfb9a220063d7e67a7164fdc5280",
+      "architecture_sha256": "bf57c21ae60cacc2c6900d4200bb4d0ec29c6968585e26551459fee6880067d2",
+      "archive_per_session_sha256": "6e85ff2e6fd73b38981e01289f7b5c9203321e5f6603df65b4e0047947b8a86d"
+    },
+    "student_kd_all_boundaries_seed0": {
+      "checkpoint_sha256": "f3b0a437759393a11372b19b8993a7dfcf853a5dd55ed700493101c09905121f",
+      "architecture_sha256": "bf57c21ae60cacc2c6900d4200bb4d0ec29c6968585e26551459fee6880067d2",
+      "archive_per_session_sha256": "5b7bfdc331ad891680246c2426e70113b9a975f49d1ca023dca90d2163b626fa"
+    },
+    "student_supervised_seed1": {
+      "checkpoint_sha256": "4d1befbb697d0cd0bc847f45b2751c4f82fd352a8c8d19eccb8feaa8320aaf22",
+      "architecture_sha256": "bf57c21ae60cacc2c6900d4200bb4d0ec29c6968585e26551459fee6880067d2",
+      "archive_per_session_sha256": "9bcffadff446e2b00233d946e50b30f9cf373bb5a3dab0d5405ece4515295863"
+    },
+    "student_kd_all_boundaries_seed1": {
+      "checkpoint_sha256": "2b6cbd4bc40a9d3a346da2dfe88113258d194cb2a37adb9a48f440f348101ce7",
+      "architecture_sha256": "bf57c21ae60cacc2c6900d4200bb4d0ec29c6968585e26551459fee6880067d2",
+      "archive_per_session_sha256": "657618349291228e4b8f7b78e9ab671a8be098512c6343dafc11edab0914604e"
+    },
+    "student_supervised_seed2": {
+      "checkpoint_sha256": "437560ce02aa3e0854e78fe72f76ab8daceddf64d427d6eef59651faa0889c1b",
+      "architecture_sha256": "bf57c21ae60cacc2c6900d4200bb4d0ec29c6968585e26551459fee6880067d2",
+      "archive_per_session_sha256": "f277d2bfe03951e68971127f107c8e69d6ac6eaae43c9d8eb65e1588ed86cc05"
+    },
+    "student_kd_all_boundaries_seed2": {
+      "checkpoint_sha256": "5ed434ae263ef4825f24de919e7d4fbe20868fd4e1bc89023a3986b15a891529",
+      "architecture_sha256": "bf57c21ae60cacc2c6900d4200bb4d0ec29c6968585e26551459fee6880067d2",
+      "archive_per_session_sha256": "984be7b06c9c91bc3587e2f8d3cc02fc3fbed3d413a6a3607d42d43881f03472"
+    }
+  },
+  "geometry": [
+    1088,
+    1920
+  ],
+  "epochs": 10,
+  "batch_size": 4,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "trainable": [
+    "fuse_conv",
+    "classifier"
+  ],
+  "train_seeds": [
+    0,
+    1,
+    2
+  ],
+  "batchnorm": "fixed population statistics throughout",
+  "objective": "unweighted cross entropy, ignore 255",
+  "split_choice": "First archived four-session draw, fixed by index. Historical frozen results were available; no adaptation outcomes were used.",
+  "method": "FP32, no TF32 or augmentation, supervised target-label fine-tuning. Held-out FP16 model forward, float32 native logit interpolation. Last update evaluated once. Rerun both frozen baselines in same environment."
+}

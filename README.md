@@ -2,7 +2,13 @@
 
 [Training protocol](records/matched_matrix_protocol_20261203.json) · [Seed-level scores](records/matched_per_seed.csv) · [Liuyang scores](records/liuyang_per_seed.csv) · [Dataset indices](splits) · [Citation](CITATION.cff)
 
-This release covers a matched comparison of three training methods, a separate evaluation on tobacco images from Liuyang and an exploratory label smoothing control. The counts support an independent check of the reported scores and paired differences. The original images and weights are distributed separately under their providers’ terms.
+The v1.1.0 benchmark covers a matched comparison of three training methods, a separate evaluation on tobacco images from Liuyang and an exploratory label smoothing control. The counts support an independent check of the reported scores and paired differences. The original images and weights are distributed separately under their providers’ terms.
+
+## Four-session CropAndWeed adaptation (v1.2.0)
+
+The [adaptation folder](adaptation/CropAndWeed) contains the training and evaluation scripts, the fixed split, the training logs and the per-image confusion counts. The three source seeds each used 52 labelled images from four acquisition sessions. All three arms were evaluated on the same 553 images from 44 held-out sessions. From the repository root, run `python adaptation/CropAndWeed/summarize_counts.py` to reproduce the three-seed means from the released counts.
+
+The [v1.2.0 release asset](https://github.com/chnoorlee/crop-weed-transfer-benchmark/releases/download/v1.2.0/CropAndWeed_adaptation.zip) contains the adaptation material alone. The earlier benchmark archive, including its 135 cohort matrices, remains available in [v1.1.0](https://doi.org/10.5281/zenodo.24886421).
 
 ## Recalculate the scores
 
